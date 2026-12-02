@@ -6,7 +6,7 @@
     "brand_id": "12245,12113,12175,283,15783,12732,15267,13046,11603,23848",
     "min_order_amount": 11.0,
     "coupon_amount": 10.0,
-    "receive_customer_num": 400,
+    "receive_customer_num": 800,
     "total_coupon_num": null
   },
   "26882": {
@@ -16,37 +16,17 @@
     "brand_id": "26882",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 300,
+    "receive_customer_num": 702,
     "total_coupon_num": 6000
   },
-  "12021": {
-    "coupon_id": 67005,
-    "coupon_name": "20元磁联达品牌商品券",
-    "brand_name": "CND-tek(磁联达)",
-    "brand_id": "12021",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 179,
-    "total_coupon_num": 4000
-  },
-  "12424": {
-    "coupon_id": 67424,
-    "coupon_name": "20元佰宏品牌指定类目商品券",
-    "brand_name": "BHFUSE(佰宏)",
-    "brand_id": "12424",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "287": {
-    "coupon_id": 67600,
-    "coupon_name": "<品牌新人>15元扬兴晶振品牌商品券",
-    "brand_name": "YXC(扬兴晶振)",
-    "brand_id": "287",
+  "12130": {
+    "coupon_id": 67200,
+    "coupon_name": "15元兴飞品牌商品券",
+    "brand_name": "XFCN(兴飞)",
+    "brand_id": "12130",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 107,
+    "receive_customer_num": 575,
     "total_coupon_num": 4000
   },
   "12113": {
@@ -56,27 +36,7 @@
     "brand_id": "12113",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12130": {
-    "coupon_id": 67200,
-    "coupon_name": "15元兴飞品牌商品券",
-    "brand_name": "XFCN(兴飞)",
-    "brand_id": "12130",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "15376": {
-    "coupon_id": 67035,
-    "coupon_name": "20元虹成电子品牌商品券",
-    "brand_name": "HC(虹成电子)",
-    "brand_id": "15376",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 252,
+    "receive_customer_num": 485,
     "total_coupon_num": 4000
   },
   "13046": {
@@ -86,7 +46,7 @@
     "brand_id": "13046",
     "min_order_amount": 11.0,
     "coupon_amount": 10.0,
-    "receive_customer_num": 86,
+    "receive_customer_num": 199,
     "total_coupon_num": 4000
   },
   "11853": {
@@ -96,7 +56,7 @@
     "brand_id": "11853",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 300,
+    "receive_customer_num": 643,
     "total_coupon_num": 4000
   },
   "12667": {
@@ -106,1797 +66,37 @@
     "brand_id": "12667",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 300,
+    "receive_customer_num": 609,
     "total_coupon_num": 4000
   },
-  "15188": {
-    "coupon_id": 67003,
-    "coupon_name": "20元广东场效应半导体品牌商品券",
-    "brand_name": "Cmos(广东场效应半导体)",
-    "brand_id": "15188",
+  "12021": {
+    "coupon_id": 67005,
+    "coupon_name": "20元磁联达品牌商品券",
+    "brand_name": "CND-tek(磁联达)",
+    "brand_id": "12021",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 219,
+    "receive_customer_num": 405,
     "total_coupon_num": 4000
   },
-  "12635": {
-    "coupon_id": 67024,
-    "coupon_name": "20元富港品牌商品券",
-    "brand_name": "FG(富港)",
-    "brand_id": "12635",
+  "15376": {
+    "coupon_id": 67035,
+    "coupon_name": "20元虹成电子品牌商品券",
+    "brand_name": "HC(虹成电子)",
+    "brand_id": "15376",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 209,
+    "receive_customer_num": 521,
     "total_coupon_num": 4000
   },
-  "13437": {
-    "coupon_id": 67043,
-    "coupon_name": "20元华轩阳电子品牌商品券",
-    "brand_name": "HXY MOSFET(华轩阳电子)",
-    "brand_id": "13437",
+  "12424": {
+    "coupon_id": 67424,
+    "coupon_name": "20元佰宏品牌指定类目商品券",
+    "brand_name": "BHFUSE(佰宏)",
+    "brand_id": "12424",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "283": {
-    "coupon_id": 66885,
-    "coupon_name": "<品牌新人>15元MPS品牌商品券",
-    "brand_name": "MPS(芯源)",
-    "brand_id": "283",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 103,
-    "total_coupon_num": 1000
-  },
-  "15863": {
-    "coupon_id": 66981,
-    "coupon_name": "15元鼎容品牌商品券",
-    "brand_name": "ACMECON(鼎容)",
-    "brand_id": "15863",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 158,
-    "total_coupon_num": 4000
-  },
-  "15783": {
-    "coupon_id": 66987,
-    "coupon_name": "15元奥特品牌商品券",
-    "brand_name": "AOTE(奥特)",
-    "brand_id": "15783",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 174,
-    "total_coupon_num": 4000
-  },
-  "17375": {
-    "coupon_id": 66989,
-    "coupon_name": "15元先进光品牌商品券",
-    "brand_name": "APSEMI(先进光)",
-    "brand_id": "17375",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 156,
-    "total_coupon_num": 4000
-  },
-  "15538": {
-    "coupon_id": 66991,
-    "coupon_name": "15元博锡品牌商品券",
-    "brand_name": "Bossie(博锡)",
-    "brand_id": "15538",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 187,
-    "total_coupon_num": 4000
-  },
-  "12353": {
-    "coupon_id": 66993,
-    "coupon_name": "15元创都品牌商品券",
-    "brand_name": "CAX(创都)",
-    "brand_id": "12353",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 185,
-    "total_coupon_num": 4000
-  },
-  "12191": {
-    "coupon_id": 66995,
-    "coupon_name": "<商城新人>15元柯爱亚品牌商品券",
-    "brand_name": "ceaiya(柯爱亚)",
-    "brand_id": "12191",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 5,
-    "total_coupon_num": 4000
-  },
-  "17513": {
-    "coupon_id": 66997,
-    "coupon_name": "15元诚韬品牌商品券",
-    "brand_name": "ChengTao(诚韬)",
-    "brand_id": "17513",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 177,
-    "total_coupon_num": 4000
-  },
-  "11425": {
-    "coupon_id": 67001,
-    "coupon_name": "<品牌新人>15元长江微电品牌商品券",
-    "brand_name": "cjiang(长江微电)",
-    "brand_id": "11425",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 54,
-    "total_coupon_num": 4000
-  },
-  "11602": {
-    "coupon_id": 67007,
-    "coupon_name": "15元驰兴电感品牌商品券",
-    "brand_name": "Coilank(驰兴电感)",
-    "brand_id": "11602",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 201,
-    "total_coupon_num": 4000
-  },
-  "11570": {
-    "coupon_id": 67011,
-    "coupon_name": "15元德尔创品牌商品券",
-    "brand_name": "Dersonic(德尔创)",
-    "brand_id": "11570",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 180,
-    "total_coupon_num": 4000
-  },
-  "12428": {
-    "coupon_id": 67014,
-    "coupon_name": "15元德旭电子品牌商品券",
-    "brand_name": "DEXU(德旭电子)",
-    "brand_id": "12428",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 164,
-    "total_coupon_num": 4000
-  },
-  "12498": {
-    "coupon_id": 67015,
-    "coupon_name": "15元振宝佳品牌商品券",
-    "brand_name": "DMBJ(振宝佳)",
-    "brand_id": "12498",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 172,
-    "total_coupon_num": 4000
-  },
-  "18256": {
-    "coupon_id": 67017,
-    "coupon_name": "15元米朗电子品牌商品券",
-    "brand_name": "Econd(米朗电子)",
-    "brand_id": "18256",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 183,
-    "total_coupon_num": 4000
-  },
-  "13455": {
-    "coupon_id": 67020,
-    "coupon_name": "15元恒连品牌商品券",
-    "brand_name": "EVERCOM(恒连)",
-    "brand_id": "13455",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 154,
-    "total_coupon_num": 4000
-  },
-  "11681": {
-    "coupon_id": 67027,
-    "coupon_name": "15元旌芯半导体品牌商品券",
-    "brand_name": "GN(旌芯半导体)",
-    "brand_id": "11681",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 164,
-    "total_coupon_num": 4000
-  },
-  "12389": {
-    "coupon_id": 67029,
-    "coupon_name": "15元品赞品牌商品券",
-    "brand_name": "G-Switch(品赞)",
-    "brand_id": "12389",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 196,
-    "total_coupon_num": 4000
-  },
-  "14053": {
-    "coupon_id": 67033,
-    "coupon_name": "15元韩下品牌商品券",
-    "brand_name": "hanxia(韩下)",
-    "brand_id": "14053",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 244,
-    "total_coupon_num": 4000
-  },
-  "27312": {
-    "coupon_id": 67037,
-    "coupon_name": "15元和佳品牌商品券",
-    "brand_name": "HEGA(和佳)",
-    "brand_id": "27312",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 157,
-    "total_coupon_num": 4000
-  },
-  "16616": {
-    "coupon_id": 67039,
-    "coupon_name": "15元恒拓电子品牌商品券",
-    "brand_name": "Hengtuo(恒拓电子)",
-    "brand_id": "16616",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 163,
-    "total_coupon_num": 4000
-  },
-  "12706": {
-    "coupon_id": 67042,
-    "coupon_name": "15元海天芯品牌商品券",
-    "brand_name": "HTCSEMI(海天芯)",
-    "brand_id": "12706",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 210,
-    "total_coupon_num": 4000
-  },
-  "15503": {
-    "coupon_id": 67045,
-    "coupon_name": "<品牌新人>15元华宇品牌商品券",
-    "brand_name": "HYDZ(华宇)",
-    "brand_id": "15503",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 87,
-    "total_coupon_num": 4000
-  },
-  "11586": {
-    "coupon_id": 67047,
-    "coupon_name": "15元鸿源精密品牌商品券",
-    "brand_name": "HYP(鸿源精密)",
-    "brand_id": "11586",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 168,
-    "total_coupon_num": 1000
-  },
-  "11954": {
-    "coupon_id": 67049,
-    "coupon_name": "<品牌新人>15元健特品牌商品券",
-    "brand_name": "JETEKPS(健特)",
-    "brand_id": "11954",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 103,
-    "total_coupon_num": 4000
-  },
-  "12313": {
-    "coupon_id": 67051,
-    "coupon_name": "15元杰盛微品牌商品券",
-    "brand_name": "JSMSEMI(杰盛微)",
-    "brand_id": "12313",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "24911": {
-    "coupon_id": 67712,
-    "coupon_name": "<品牌新人>15元桂光光电品牌商品券",
-    "brand_name": "Guiguang light(桂光光电)",
-    "brand_id": "24911",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 58,
-    "total_coupon_num": 4000
-  },
-  "832": {
-    "coupon_id": 67486,
-    "coupon_name": "<品牌新人>15元航顺品牌商品券",
-    "brand_name": "HK(航顺)",
-    "brand_id": "832",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 155,
-    "total_coupon_num": 4000
-  },
-  "11930": {
-    "coupon_id": 67083,
-    "coupon_name": "25元米客方德品牌商品券",
-    "brand_name": "MK(米客方德)",
-    "brand_id": "11930",
-    "min_order_amount": 26.0,
-    "coupon_amount": 25.0,
-    "receive_customer_num": 278,
-    "total_coupon_num": 4000
-  },
-  "16003": {
-    "coupon_id": 67189,
-    "coupon_name": "25元技象科技品牌商品券",
-    "brand_name": "techphant(技象科技)",
-    "brand_id": "16003",
-    "min_order_amount": 26.0,
-    "coupon_amount": 25.0,
-    "receive_customer_num": 256,
-    "total_coupon_num": 4000
-  },
-  "18603": {
-    "coupon_id": 67619,
-    "coupon_name": "25元创粤品牌商品券",
-    "brand_name": "CHUANGYUE(创粤)",
-    "brand_id": "18603",
-    "min_order_amount": 26.0,
-    "coupon_amount": 25.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12460": {
-    "coupon_id": 67639,
-    "coupon_name": "25元捷容品牌商品券",
-    "brand_name": "JIERONG(捷容)",
-    "brand_id": "12460",
-    "min_order_amount": 26.0,
-    "coupon_amount": 25.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "11898": {
-    "coupon_id": 67057,
-    "coupon_name": "20元凯越翔品牌商品券",
-    "brand_name": "KYX(凯越翔)",
-    "brand_id": "11898",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "16049": {
-    "coupon_id": 67071,
-    "coupon_name": "<品牌新人>20元元磁品牌商品券",
-    "brand_name": "Magnetsyc(元磁)",
-    "brand_id": "16049",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 138,
-    "total_coupon_num": 4000
-  },
-  "365": {
-    "coupon_id": 67077,
-    "coupon_name": "<品牌新人>20元美铼品牌商品券",
-    "brand_name": "MetalLions(美铼)",
-    "brand_id": "365",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 128,
-    "total_coupon_num": 4000
-  },
-  "11761": {
-    "coupon_id": 67095,
-    "coupon_name": "<品牌新人>20元开步睿思品牌商品券",
-    "brand_name": "RESI(开步睿思)",
-    "brand_id": "11761",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 170,
-    "total_coupon_num": 4000
-  },
-  "13306": {
-    "coupon_id": 67214,
-    "coupon_name": "20元易川品牌商品券",
-    "brand_name": "YLPTEC(易川)",
-    "brand_id": "13306",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "27131": {
-    "coupon_id": 67232,
-    "coupon_name": "20元领晨品牌商品券",
-    "brand_name": "领晨",
-    "brand_id": "27131",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "11854": {
-    "coupon_id": 67398,
-    "coupon_name": "20元宝乘品牌商品券",
-    "brand_name": "baocheng(宝乘)",
-    "brand_id": "11854",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12606": {
-    "coupon_id": 67426,
-    "coupon_name": "20元比诺星品牌商品券",
-    "brand_name": "BNstar(比诺星)",
-    "brand_id": "12606",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "15453": {
-    "coupon_id": 67454,
-    "coupon_name": "20元易成品牌商品券",
-    "brand_name": "EVISUN(易成)",
-    "brand_id": "15453",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "24398": {
-    "coupon_id": 67456,
-    "coupon_name": "20元高芯电子品牌商品券",
-    "brand_name": "FAUKU(高芯电子)",
-    "brand_id": "24398",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "991": {
-    "coupon_id": 67492,
-    "coupon_name": "20元荣誉品牌商品券",
-    "brand_name": "HONOR(荣誉)",
-    "brand_id": "991",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "11956": {
-    "coupon_id": 67526,
-    "coupon_name": "20元连线电子品牌商品券",
-    "brand_name": "LX(连线电子)",
-    "brand_id": "11956",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 299,
-    "total_coupon_num": 4000
-  },
-  "11955": {
-    "coupon_id": 67556,
-    "coupon_name": "20元首韩品牌商品券",
-    "brand_name": "SHOU HAN(首韩)",
-    "brand_id": "11955",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "941": {
-    "coupon_id": 67577,
-    "coupon_name": "20元微硕品牌指定类目商品券",
-    "brand_name": "WINSOK(微硕)",
-    "brand_id": "941",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "18673": {
-    "coupon_id": 67594,
-    "coupon_name": "20元佑驰品牌商品券",
-    "brand_name": "YOUCHI(佑驰)",
-    "brand_id": "18673",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "25059": {
-    "coupon_id": 67616,
-    "coupon_name": "20元加安电子品牌商品券",
-    "brand_name": "Cansec Wireless(加安电子)",
-    "brand_id": "25059",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 297,
-    "total_coupon_num": 4000
-  },
-  "15353": {
-    "coupon_id": 67617,
-    "coupon_name": "<品牌新人>20元正成品牌商品券",
-    "brand_name": "CAZN(正成)",
-    "brand_id": "15353",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 196,
-    "total_coupon_num": 4000
-  },
-  "12362": {
-    "coupon_id": 67658,
-    "coupon_name": "20元微尔品牌商品券",
-    "brand_name": "WIER(微尔)",
-    "brand_id": "12362",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 2000
-  },
-  "462": {
-    "coupon_id": 67666,
-    "coupon_name": "20元台湾陆海品牌商品券",
-    "brand_name": "台湾陆海",
-    "brand_id": "462",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "13503": {
-    "coupon_id": 67674,
-    "coupon_name": "20元祥星电子品牌商品券",
-    "brand_name": "E-NETTR(祥星电子)",
-    "brand_id": "13503",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "27539": {
-    "coupon_id": 67698,
-    "coupon_name": "20元兆达鑫品牌商品券",
-    "brand_name": "WTT(兆达鑫)",
-    "brand_id": "27539",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "15352": {
-    "coupon_id": 67709,
-    "coupon_name": "<品牌新人>20元宏嘉诚品牌商品券",
-    "brand_name": "R+O(宏嘉诚)",
-    "brand_id": "15352",
-    "min_order_amount": 21.0,
-    "coupon_amount": 20.0,
-    "receive_customer_num": 71,
-    "total_coupon_num": 4000
-  },
-  "13374": {
-    "coupon_id": 67053,
-    "coupon_name": "15元钜兴品牌商品券",
-    "brand_name": "JUXING(钜兴)",
-    "brand_id": "13374",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "11478": {
-    "coupon_id": 67055,
-    "coupon_name": "<品牌新人>15元康奈克斯电气品牌商品券",
-    "brand_name": "KANGNEX(康奈克斯电气)",
-    "brand_id": "11478",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 128,
-    "total_coupon_num": 4000
-  },
-  "14041": {
-    "coupon_id": 67059,
-    "coupon_name": "15元蓝图微电品牌商品券",
-    "brand_name": "LanTu Micro(蓝图微电)",
-    "brand_id": "14041",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 284,
-    "total_coupon_num": 4000
-  },
-  "11948": {
-    "coupon_id": 67061,
-    "coupon_name": "15元雷卯电子品牌商品券",
-    "brand_name": "Leiditech(雷卯电子)",
-    "brand_id": "11948",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 290,
-    "total_coupon_num": 4000
-  },
-  "11743": {
-    "coupon_id": 67064,
-    "coupon_name": "15元鲁光品牌商品券",
-    "brand_name": "LGE(鲁光)",
-    "brand_id": "11743",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12139": {
-    "coupon_id": 67065,
-    "coupon_name": "15元里阳半导体品牌商品券",
-    "brand_name": "Liown(里阳半导体)",
-    "brand_id": "12139",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 291,
-    "total_coupon_num": 4000
-  },
-  "15464": {
-    "coupon_id": 67067,
-    "coupon_name": "15元陆特品牌商品券",
-    "brand_name": "LUTE(陆特)",
-    "brand_id": "15464",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "15920": {
-    "coupon_id": 67069,
-    "coupon_name": "15元灵星芯微品牌商品券",
-    "brand_name": "LX(灵星芯微)",
-    "brand_id": "15920",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "15340": {
-    "coupon_id": 67075,
-    "coupon_name": "15元兆星品牌商品券",
-    "brand_name": "Megastar(兆星)",
-    "brand_id": "15340",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12131": {
-    "coupon_id": 67079,
-    "coupon_name": "15元毫欧品牌商品券",
-    "brand_name": "Milliohm(毫欧)",
-    "brand_id": "12131",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "11880": {
-    "coupon_id": 67082,
-    "coupon_name": "15元明硕品牌商品券",
-    "brand_name": "MINTRON(明硕)",
-    "brand_id": "11880",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 285,
-    "total_coupon_num": 4000
-  },
-  "15356": {
-    "coupon_id": 67085,
-    "coupon_name": "15元纽航品牌商品券",
-    "brand_name": "NH(纽航)",
-    "brand_id": "15356",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "17208": {
-    "coupon_id": 67089,
-    "coupon_name": "15元徕飞品牌商品券",
-    "brand_name": "Nyfea(徕飞)",
-    "brand_id": "17208",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12580": {
-    "coupon_id": 67091,
-    "coupon_name": "15元欧思科品牌商品券",
-    "brand_name": "OPSCO(欧思科)",
-    "brand_id": "12580",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 70,
-    "total_coupon_num": 2000
-  },
-  "15768": {
-    "coupon_id": 67097,
-    "coupon_name": "15元瑞鑫品牌商品券",
-    "brand_name": "ReSine PS(瑞鑫)",
-    "brand_id": "15768",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 268,
-    "total_coupon_num": 4000
-  },
-  "17425": {
-    "coupon_id": 67103,
-    "coupon_name": "15元升阳品牌商品券",
-    "brand_name": "SHENGYANG(升阳)",
-    "brand_id": "17425",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "1138": {
-    "coupon_id": 67105,
-    "coupon_name": "<品牌新人>15元时科品牌商品券",
-    "brand_name": "SHIKUES(时科)",
-    "brand_id": "1138",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 115,
-    "total_coupon_num": 4000
-  },
-  "15945": {
-    "coupon_id": 67107,
-    "coupon_name": "15元矽普品牌商品券",
-    "brand_name": "Siliup(矽普)",
-    "brand_id": "15945",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12572": {
-    "coupon_id": 67109,
-    "coupon_name": "15元SM Switch品牌商品券",
-    "brand_name": "SM Switch",
-    "brand_id": "12572",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 281,
-    "total_coupon_num": 4000
-  },
-  "1218": {
-    "coupon_id": 67111,
-    "coupon_name": "15元硕方品牌商品券",
-    "brand_name": "SOFNG(硕方)",
-    "brand_id": "1218",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 297,
-    "total_coupon_num": 4000
-  },
-  "1056": {
-    "coupon_id": 67115,
-    "coupon_name": "15元圣融达品牌商品券",
-    "brand_name": "SRD(圣融达)",
-    "brand_id": "1056",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 297,
-    "total_coupon_num": 4000
-  },
-  "11597": {
-    "coupon_id": 67117,
-    "coupon_name": "15元松田品牌商品券",
-    "brand_name": "STE(松田)",
-    "brand_id": "11597",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "1195": {
-    "coupon_id": 67119,
-    "coupon_name": "<品牌新人>15元森美特品牌商品券",
-    "brand_name": "SUNMATE(森美特)",
-    "brand_id": "1195",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 145,
-    "total_coupon_num": 4000
-  },
-  "12612": {
-    "coupon_id": 67181,
-    "coupon_name": "15元国晶微半导体品牌商品券",
-    "brand_name": "SUPSiC(国晶微半导体)",
-    "brand_id": "12612",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 292,
-    "total_coupon_num": 4000
-  },
-  "11353": {
-    "coupon_id": 67183,
-    "coupon_name": "15元顺翔诺品牌商品券",
-    "brand_name": "SXN(顺翔诺)",
-    "brand_id": "11353",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "13178": {
-    "coupon_id": 67186,
-    "coupon_name": "15元台冠电子品牌商品券",
-    "brand_name": "TDD(台冠电子)",
-    "brand_id": "13178",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 281,
-    "total_coupon_num": 4000
-  },
-  "12241": {
-    "coupon_id": 67188,
-    "coupon_name": "15元台舟品牌商品券",
-    "brand_name": "TECH PUBLIC(台舟)",
-    "brand_id": "12241",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "11939": {
-    "coupon_id": 67191,
-    "coupon_name": "<品牌新人>15元信安品牌商品券",
-    "brand_name": "Truesemi(信安)",
-    "brand_id": "11939",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 169,
-    "total_coupon_num": 4000
-  },
-  "12297": {
-    "coupon_id": 67193,
-    "coupon_name": "15元拓展光电品牌商品券",
-    "brand_name": "TUOZHAN(拓展光电)",
-    "brand_id": "12297",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12376": {
-    "coupon_id": 67196,
-    "coupon_name": "15元迪嘉品牌商品券",
-    "brand_name": "TWGMC(迪嘉)",
-    "brand_id": "12376",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12006": {
-    "coupon_id": 67197,
-    "coupon_name": "15元友贸品牌商品券",
-    "brand_name": "UMaxconn(友贸)",
-    "brand_id": "12006",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 273,
-    "total_coupon_num": 4000
-  },
-  "12469": {
-    "coupon_id": 67201,
-    "coupon_name": "15元成兴光品牌商品券",
-    "brand_name": "XINGLIGHT(成兴光)",
-    "brand_id": "12469",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "15267": {
-    "coupon_id": 67203,
-    "coupon_name": "15元祥如品牌商品券",
-    "brand_name": "XR(祥如)",
-    "brand_id": "15267",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "11687": {
-    "coupon_id": 67206,
-    "coupon_name": "15元讯普品牌商品券",
-    "brand_name": "XUNPU(讯普)",
-    "brand_id": "11687",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12510": {
-    "coupon_id": 67209,
-    "coupon_name": "<品牌新人>15元佑风微品牌商品券",
-    "brand_name": "YFW(佑风微)",
-    "brand_id": "12510",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 124,
-    "total_coupon_num": 4000
-  },
-  "11837": {
-    "coupon_id": 67211,
-    "coupon_name": "<品牌新人>15元益嘉源品牌商品券",
-    "brand_name": "YJYCOIN(益嘉源)",
-    "brand_id": "11837",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 115,
-    "total_coupon_num": 4000
-  },
-  "966": {
-    "coupon_id": 67216,
-    "coupon_name": "<品牌新人>15元国星光电品牌商品券",
-    "brand_name": "国星光电",
-    "brand_id": "966",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 105,
-    "total_coupon_num": 4000
-  },
-  "27311": {
-    "coupon_id": 67220,
-    "coupon_name": "15元合肥智感品牌指定类目商品券",
-    "brand_name": "合肥智感",
-    "brand_id": "27311",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 251,
-    "total_coupon_num": 4000
-  },
-  "13447": {
-    "coupon_id": 67223,
-    "coupon_name": "15元康深品牌商品券",
-    "brand_name": "康深",
-    "brand_id": "13447",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 257,
-    "total_coupon_num": 4000
-  },
-  "24412": {
-    "coupon_id": 67234,
-    "coupon_name": "15元晁禾品牌商品券",
-    "brand_name": "CCX(晁禾)",
-    "brand_id": "24412",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 278,
-    "total_coupon_num": 4000
-  },
-  "16239": {
-    "coupon_id": 67235,
-    "coupon_name": "15元创慧电子品牌商品券",
-    "brand_name": "CH(创慧电子)",
-    "brand_id": "16239",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 2000
-  },
-  "15372": {
-    "coupon_id": 67236,
-    "coupon_name": "15元勤本品牌指定类目商品券",
-    "brand_name": "CHIN-BAN(勤本)",
-    "brand_id": "15372",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 260,
-    "total_coupon_num": 3000
-  },
-  "24904": {
-    "coupon_id": 67237,
-    "coupon_name": "15元芯涛微品牌商品券",
-    "brand_name": "chipfountain(芯涛微)",
-    "brand_id": "24904",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 252,
-    "total_coupon_num": 4000
-  },
-  "18591": {
-    "coupon_id": 67239,
-    "coupon_name": "15元铭易轩品牌指定类目商品券",
-    "brand_name": "DDY(德立)/MYX(铭易轩)",
-    "brand_id": "18591",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 256,
-    "total_coupon_num": 4000
-  },
-  "13157": {
-    "coupon_id": 67240,
-    "coupon_name": "<品牌新人>15元共模半导体品牌商品券",
-    "brand_name": "GONGMOSEMI(共模半导体)",
-    "brand_id": "13157",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 185,
-    "total_coupon_num": 4000
-  },
-  "25414": {
-    "coupon_id": 67241,
-    "coupon_name": "15元云睿品牌商品券",
-    "brand_name": "Gyunrui(云睿)",
-    "brand_id": "25414",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 290,
-    "total_coupon_num": 4000
-  },
-  "12515": {
-    "coupon_id": 67242,
-    "coupon_name": "15元霍尔微电子品牌商品券",
-    "brand_name": "Hallwee(霍尔微电子)",
-    "brand_id": "12515",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 265,
-    "total_coupon_num": 4000
-  },
-  "16923": {
-    "coupon_id": 67243,
-    "coupon_name": "15元豪帮高科品牌商品券",
-    "brand_name": "HBGK(豪帮高科)",
-    "brand_id": "16923",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 265,
-    "total_coupon_num": 4000
-  },
-  "13390": {
-    "coupon_id": 67245,
-    "coupon_name": "<品牌新人>15元芯声品牌商品券",
-    "brand_name": "HRE(芯声)",
-    "brand_id": "13390",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 71,
-    "total_coupon_num": 4000
-  },
-  "11537": {
-    "coupon_id": 67299,
-    "coupon_name": "<品牌新人>15元赢海品牌商品券",
-    "brand_name": "INGHAi(赢海)",
-    "brand_id": "11537",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 126,
-    "total_coupon_num": 4000
-  },
-  "11601": {
-    "coupon_id": 67300,
-    "coupon_name": "15元晶创和立品牌商品券",
-    "brand_name": "JCHL(晶创和立)",
-    "brand_id": "11601",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 272,
-    "total_coupon_num": 4000
-  },
-  "18554": {
-    "coupon_id": 67301,
-    "coupon_name": "15元晶力源品牌商品券",
-    "brand_name": "JLYE(晶力源)",
-    "brand_id": "18554",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 264,
-    "total_coupon_num": 4000
-  },
-  "18660": {
-    "coupon_id": 67302,
-    "coupon_name": "15元乔顿品牌商品券",
-    "brand_name": "JORDUN(乔顿)",
-    "brand_id": "18660",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 253,
-    "total_coupon_num": 4000
-  },
-  "12351": {
-    "coupon_id": 67305,
-    "coupon_name": "15元科或品牌商品券",
-    "brand_name": "KOHERelec(科或)",
-    "brand_id": "12351",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 265,
-    "total_coupon_num": 4000
-  },
-  "11973": {
-    "coupon_id": 67306,
-    "coupon_name": "15元科雅品牌商品券",
-    "brand_name": "KYET(科雅)",
-    "brand_id": "11973",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "11995": {
-    "coupon_id": 67307,
-    "coupon_name": "<品牌新人>15元朗瑞品牌商品券",
-    "brand_name": "LR(朗瑞)",
-    "brand_id": "11995",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 149,
-    "total_coupon_num": 4000
-  },
-  "15257": {
-    "coupon_id": 67308,
-    "coupon_name": "15元蓝晶品牌商品券",
-    "brand_name": "Lucki(蓝晶)",
-    "brand_id": "15257",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 260,
-    "total_coupon_num": 4000
-  },
-  "15818": {
-    "coupon_id": 67309,
-    "coupon_name": "15元长兴品牌商品券",
-    "brand_name": "CX(长兴)",
-    "brand_id": "15818",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 263,
-    "total_coupon_num": 4000
-  },
-  "12133": {
-    "coupon_id": 67323,
-    "coupon_name": "15元尼博星品牌商品券",
-    "brand_name": "NYBOXING(尼博星)",
-    "brand_id": "12133",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 273,
-    "total_coupon_num": 4000
-  },
-  "11694": {
-    "coupon_id": 67327,
-    "coupon_name": "15元上海矽朋品牌商品券",
-    "brand_name": "Siproin(上海矽朋)",
-    "brand_id": "11694",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "13181": {
-    "coupon_id": 67328,
-    "coupon_name": "<品牌新人>15元索斯特品牌商品券",
-    "brand_name": "SOSET(索斯特)",
-    "brand_id": "13181",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 160,
-    "total_coupon_num": 4000
-  },
-  "12586": {
-    "coupon_id": 67329,
-    "coupon_name": "15元斯瑞特品牌商品券",
-    "brand_name": "SRT(斯瑞特)",
-    "brand_id": "12586",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 256,
-    "total_coupon_num": 4000
-  },
-  "12547": {
-    "coupon_id": 67330,
-    "coupon_name": "15元德律风根品牌商品券",
-    "brand_name": "TFSS(德律风根)",
-    "brand_id": "12547",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 249,
-    "total_coupon_num": 4000
-  },
-  "11696": {
-    "coupon_id": 67331,
-    "coupon_name": "15元泰晶品牌商品券",
-    "brand_name": "TKD(泰晶)",
-    "brand_id": "11696",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 261,
-    "total_coupon_num": 4000
-  },
-  "11401": {
-    "coupon_id": 67354,
-    "coupon_name": "15元黄宝石品牌商品券",
-    "brand_name": "TOPAZCON(黄宝石)",
-    "brand_id": "11401",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 3000
-  },
-  "11941": {
-    "coupon_id": 67355,
-    "coupon_name": "15元天源品牌商品券",
-    "brand_name": "TPOWER(天源)",
-    "brand_id": "11941",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 272,
-    "total_coupon_num": 4000
-  },
-  "12546": {
-    "coupon_id": 67356,
-    "coupon_name": "15元创捷品牌商品券",
-    "brand_name": "TROQ(创捷)",
-    "brand_id": "12546",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 275,
-    "total_coupon_num": 4000
-  },
-  "18304": {
-    "coupon_id": 67357,
-    "coupon_name": "<品牌新人>15元万盛品牌商品券",
-    "brand_name": "WALSON(万盛)",
-    "brand_id": "18304",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 158,
-    "total_coupon_num": 1000
-  },
-  "1250": {
-    "coupon_id": 67359,
-    "coupon_name": "15元worldsemi品牌商品券",
-    "brand_name": "worldsemi",
-    "brand_id": "1250",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "18771": {
-    "coupon_id": 67360,
-    "coupon_name": "<品牌新人>15元兴华鑫品牌商品券",
-    "brand_name": "XHXDZ(兴华鑫)",
-    "brand_id": "18771",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 111,
-    "total_coupon_num": 4000
-  },
-  "12211": {
-    "coupon_id": 67361,
-    "coupon_name": "15元信路达品牌商品券",
-    "brand_name": "XINLUDA(信路达)",
-    "brand_id": "12211",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 288,
-    "total_coupon_num": 4000
-  },
-  "16031": {
-    "coupon_id": 67362,
-    "coupon_name": "15元旭茂微品牌商品券",
-    "brand_name": "XUMAO(旭茂微)",
-    "brand_id": "16031",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 272,
-    "total_coupon_num": 4000
-  },
-  "15465": {
-    "coupon_id": 67363,
-    "coupon_name": "15元宇熙精密品牌商品券",
-    "brand_name": "Yxcon(宇熙精密)",
-    "brand_id": "15465",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 268,
-    "total_coupon_num": 4000
-  },
-  "16617": {
-    "coupon_id": 67364,
-    "coupon_name": "15元温达电子品牌商品券",
-    "brand_name": "ZGWD(温达电子)",
-    "brand_id": "16617",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 250,
-    "total_coupon_num": 4000
-  },
-  "16268": {
-    "coupon_id": 67367,
-    "coupon_name": "<品牌新人>15元同晶品牌指定类目商品券",
-    "brand_name": "同晶",
-    "brand_id": "16268",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 148,
-    "total_coupon_num": 4000
-  },
-  "13155": {
-    "coupon_id": 67379,
-    "coupon_name": "<品牌新人>15元千如品牌商品券",
-    "brand_name": "ABC(千如)",
-    "brand_id": "13155",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 148,
-    "total_coupon_num": 4000
-  },
-  "11549": {
-    "coupon_id": 67382,
-    "coupon_name": "15元安邦品牌商品券",
-    "brand_name": "AnBon(安邦)",
-    "brand_id": "11549",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 270,
-    "total_coupon_num": 3000
-  },
-  "15280": {
-    "coupon_id": 67397,
-    "coupon_name": "15元爱普微品牌商品券",
-    "brand_name": "APV(爱普微)",
-    "brand_id": "15280",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12175": {
-    "coupon_id": 67423,
-    "coupon_name": "15元蝙蝠无线品牌商品券",
-    "brand_name": "BAT WIRELESS(蝙蝠无线)",
-    "brand_id": "12175",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 281,
-    "total_coupon_num": 4000
-  },
-  "11393": {
-    "coupon_id": 67428,
-    "coupon_name": "<品牌新人>15元伯恩半导体品牌商品券",
-    "brand_name": "BORN(伯恩半导体)",
-    "brand_id": "11393",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 112,
-    "total_coupon_num": 4000
-  },
-  "16108": {
-    "coupon_id": 67431,
-    "coupon_name": "15元宝讯品牌商品券",
-    "brand_name": "BXCONN(宝讯)",
-    "brand_id": "16108",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 284,
-    "total_coupon_num": 4000
-  },
-  "27055": {
-    "coupon_id": 67432,
-    "coupon_name": "15元今凯品牌商品券",
-    "brand_name": "CHK(今凯)",
-    "brand_id": "27055",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 245,
-    "total_coupon_num": 4000
-  },
-  "1262": {
-    "coupon_id": 67434,
-    "coupon_name": "<品牌新人>15元灿科盟品牌商品券",
-    "brand_name": "Ckmtw(灿科盟)",
-    "brand_id": "1262",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 119,
-    "total_coupon_num": 4000
-  },
-  "15742": {
-    "coupon_id": 67436,
-    "coupon_name": "15元中戈泰斗品牌商品券",
-    "brand_name": "cntitle(中戈泰斗)",
-    "brand_id": "15742",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 244,
-    "total_coupon_num": 4000
-  },
-  "1186": {
-    "coupon_id": 67438,
-    "coupon_name": "15元长运通品牌商品券",
-    "brand_name": "CYT(长运通)",
-    "brand_id": "1186",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 247,
-    "total_coupon_num": 4000
-  },
-  "13141": {
-    "coupon_id": 67441,
-    "coupon_name": "15元德立品牌指定类目商品券",
-    "brand_name": "DDY(德立)",
-    "brand_id": "13141",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 250,
-    "total_coupon_num": 4000
-  },
-  "13026": {
-    "coupon_id": 67442,
-    "coupon_name": "<品牌新人>15元德艺隆品牌商品券",
-    "brand_name": "DEALON(德艺隆)",
-    "brand_id": "13026",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 124,
-    "total_coupon_num": 4000
-  },
-  "15765": {
-    "coupon_id": 67444,
-    "coupon_name": "15元德利品牌商品券",
-    "brand_name": "DLL(德利)",
-    "brand_id": "15765",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 265,
-    "total_coupon_num": 4000
-  },
-  "16607": {
-    "coupon_id": 67446,
-    "coupon_name": "15元杜因特品牌商品券",
-    "brand_name": "DOINGTER(杜因特)",
-    "brand_id": "16607",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 2000
-  },
-  "14038": {
-    "coupon_id": 67448,
-    "coupon_name": "15元静芯品牌商品券",
-    "brand_name": "ElecSuper(静芯)",
-    "brand_id": "14038",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "27274": {
-    "coupon_id": 67450,
-    "coupon_name": "15元恩盛品牌商品券",
-    "brand_name": "ES(恩盛)",
-    "brand_id": "27274",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 254,
-    "total_coupon_num": 4000
-  },
-  "1207": {
-    "coupon_id": 67452,
-    "coupon_name": "<品牌新人>15元申风品牌商品券",
-    "brand_name": "everanalog(申风)",
-    "brand_id": "1207",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 149,
-    "total_coupon_num": 4000
-  },
-  "15954": {
-    "coupon_id": 67458,
-    "coupon_name": "15元富隆电子品牌商品券",
-    "brand_name": "FOLLON(富隆电子)",
-    "brand_id": "15954",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 297,
-    "total_coupon_num": 2000
-  },
-  "13045": {
-    "coupon_id": 67460,
-    "coupon_name": "15元富信品牌商品券",
-    "brand_name": "FOSAN(富捷/富信)",
-    "brand_id": "13045",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12406": {
-    "coupon_id": 67464,
-    "coupon_name": "15元富芯森美品牌商品券",
-    "brand_name": "FUXINSEMI(富芯森美)",
-    "brand_id": "12406",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "18721": {
-    "coupon_id": 67466,
-    "coupon_name": "15元绿微品牌商品券",
-    "brand_name": "GMIC(绿微)",
-    "brand_id": "18721",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "12245": {
-    "coupon_id": 67468,
-    "coupon_name": "15元固得沃克品牌商品券",
-    "brand_name": "GOODWORK(固得沃克)",
-    "brand_id": "12245",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "18661": {
-    "coupon_id": 67470,
-    "coupon_name": "15元固电品牌商品券",
-    "brand_name": "GUDIAN(固电)",
-    "brand_id": "18661",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 261,
-    "total_coupon_num": 4000
-  },
-  "24427": {
-    "coupon_id": 67472,
-    "coupon_name": "15元国连品牌商品券",
-    "brand_name": "GUOCONN(国连)",
-    "brand_id": "24427",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 261,
-    "total_coupon_num": 4000
-  },
-  "12025": {
-    "coupon_id": 67474,
-    "coupon_name": "15元汉博品牌商品券",
-    "brand_name": "HANBO(汉博)",
-    "brand_id": "12025",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 294,
-    "total_coupon_num": 4000
-  },
-  "27487": {
-    "coupon_id": 67477,
-    "coupon_name": "15元华铸品牌商品券",
-    "brand_name": "Hawtry(华铸)",
-    "brand_id": "27487",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 254,
-    "total_coupon_num": 4000
-  },
-  "12732": {
-    "coupon_id": 67479,
-    "coupon_name": "15元华灿天禄品牌商品券",
-    "brand_name": "HCTL(华灿天禄)",
-    "brand_id": "12732",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "13047": {
-    "coupon_id": 67480,
-    "coupon_name": "15元华德共创品牌商品券",
-    "brand_name": "HDGC(华德共创)",
-    "brand_id": "13047",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 271,
-    "total_coupon_num": 4000
-  },
-  "12343": {
-    "coupon_id": 67482,
-    "coupon_name": "15元赫尔半导体品牌商品券",
-    "brand_name": "HEERMICR(赫尔半导体)",
-    "brand_id": "12343",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 259,
-    "total_coupon_num": 4000
-  },
-  "15271": {
-    "coupon_id": 67484,
-    "coupon_name": "15元恒利泰品牌商品券",
-    "brand_name": "HenryTech(恒利泰)",
-    "brand_id": "15271",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 257,
-    "total_coupon_num": 4000
-  },
-  "17129": {
-    "coupon_id": 67488,
-    "coupon_name": "15元华明通品牌商品券",
-    "brand_name": "HMTCONN(华明通)",
-    "brand_id": "17129",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 257,
-    "total_coupon_num": 4000
-  },
-  "11834": {
-    "coupon_id": 67284,
-    "coupon_name": "15元华宇创品牌工业品券",
-    "brand_name": "HOAUC(华宇创)",
-    "brand_id": "11834",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 238,
-    "total_coupon_num": 2000
-  },
-  "13168": {
-    "coupon_id": 67496,
-    "coupon_name": "15元鸿瑞凯电子品牌商品券",
-    "brand_name": "HRK(鸿瑞凯电子)",
-    "brand_id": "13168",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 291,
-    "total_coupon_num": 4000
-  },
-  "15355": {
-    "coupon_id": 67498,
-    "coupon_name": "15元华昕品牌商品券",
-    "brand_name": "HUAXIN(华昕)",
-    "brand_id": "15355",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 257,
-    "total_coupon_num": 4000
-  },
-  "15462": {
-    "coupon_id": 67500,
-    "coupon_name": "15元安芯微半导体品牌商品券",
-    "brand_name": "ISOMICRON(安芯微半导体)",
-    "brand_id": "15462",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 249,
-    "total_coupon_num": 4000
-  },
-  "16697": {
-    "coupon_id": 67502,
-    "coupon_name": "<品牌新人>15元金比莱品牌商品券",
-    "brand_name": "JBL(金比莱)",
-    "brand_id": "16697",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 177,
-    "total_coupon_num": 4000
-  },
-  "11947": {
-    "coupon_id": 67504,
-    "coupon_name": "<品牌新人>15元晶光华品牌商品券",
-    "brand_name": "JGHC(晶光华)",
-    "brand_id": "11947",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 131,
-    "total_coupon_num": 4000
-  },
-  "18565": {
-    "coupon_id": 67506,
-    "coupon_name": "15元文章济美品牌商品券",
-    "brand_name": "JMEconn(文章济美)",
-    "brand_id": "18565",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 253,
-    "total_coupon_num": 4000
-  },
-  "15459": {
-    "coupon_id": 67508,
-    "coupon_name": "15元强生光电品牌商品券",
-    "brand_name": "JNJOPTO(强生光电)",
-    "brand_id": "15459",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 279,
-    "total_coupon_num": 4000
-  },
-  "349": {
-    "coupon_id": 67510,
-    "coupon_name": "15元钜硕电子品牌商品券",
-    "brand_name": "JS(钜硕电子)",
-    "brand_id": "349",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "17201": {
-    "coupon_id": 67512,
-    "coupon_name": "15元晶泰达品牌商品券",
-    "brand_name": "JTD(晶泰达)",
-    "brand_id": "17201",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 258,
-    "total_coupon_num": 4000
-  },
-  "11647": {
-    "coupon_id": 67514,
-    "coupon_name": "<品牌新人>15元金航标品牌商品券",
-    "brand_name": "kinghelm(金航标)",
-    "brand_id": "11647",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 95,
-    "total_coupon_num": 1000
-  },
-  "12108": {
-    "coupon_id": 67517,
-    "coupon_name": "<品牌新人>15元科尼盛品牌商品券",
-    "brand_name": "KNSCHA(科尼盛)",
-    "brand_id": "12108",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 123,
-    "total_coupon_num": 4000
-  },
-  "15592": {
-    "coupon_id": 67518,
-    "coupon_name": "15元科泰普品牌商品券",
-    "brand_name": "KTP(科泰普)",
-    "brand_id": "15592",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 284,
-    "total_coupon_num": 4000
-  },
-  "12531": {
-    "coupon_id": 67522,
-    "coupon_name": "15元连盛品牌商品券",
-    "brand_name": "Liansheng(连盛)",
-    "brand_id": "12531",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 258,
-    "total_coupon_num": 2000
-  },
-  "15302": {
-    "coupon_id": 67524,
-    "coupon_name": "<品牌新人>15元聆麦声学品牌商品券",
-    "brand_name": "LinkMems(聆麦声学)",
-    "brand_id": "15302",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 155,
-    "total_coupon_num": 4000
-  },
-  "15466": {
-    "coupon_id": 67528,
-    "coupon_name": "<品牌新人>15元连欣科技品牌商品券",
-    "brand_name": "LX(连欣科技)",
-    "brand_id": "15466",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 117,
-    "total_coupon_num": 4000
-  },
-  "25051": {
-    "coupon_id": 67530,
-    "coupon_name": "15元连兴旺电子品牌商品券",
-    "brand_name": "LXWCONN(连兴旺电子)",
-    "brand_id": "25051",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 277,
+    "receive_customer_num": 470,
     "total_coupon_num": 4000
   },
   "164": {
@@ -1906,537 +106,17 @@
     "brand_id": "164",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 98,
+    "receive_customer_num": 164,
     "total_coupon_num": 4000
   },
-  "11965": {
-    "coupon_id": 67537,
-    "coupon_name": "15元美华品牌商品券",
-    "brand_name": "MEIHUA(美华)",
-    "brand_id": "11965",
+  "287": {
+    "coupon_id": 67600,
+    "coupon_name": "<品牌新人>15元扬兴晶振品牌商品券",
+    "brand_name": "YXC(扬兴晶振)",
+    "brand_id": "287",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 279,
-    "total_coupon_num": 4000
-  },
-  "13052": {
-    "coupon_id": 67539,
-    "coupon_name": "15元迈诺斯品牌商品券",
-    "brand_name": "minos(迈诺斯)",
-    "brand_id": "13052",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "15548": {
-    "coupon_id": 67540,
-    "coupon_name": "15元美禄科技品牌商品券",
-    "brand_name": "MP(美禄科技)",
-    "brand_id": "15548",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 294,
-    "total_coupon_num": 4000
-  },
-  "27130": {
-    "coupon_id": 67544,
-    "coupon_name": "15元信达兴品牌商品券",
-    "brand_name": "Powersi(信达兴)",
-    "brand_id": "27130",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 258,
-    "total_coupon_num": 4000
-  },
-  "12072": {
-    "coupon_id": 67546,
-    "coupon_name": "15元谱罗德品牌商品券",
-    "brand_name": "PROD(谱罗德)",
-    "brand_id": "12072",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "13712": {
-    "coupon_id": 67548,
-    "coupon_name": "<品牌新人>15元正芯半导体品牌商品券",
-    "brand_name": "RealChip(正芯半导体)",
-    "brand_id": "13712",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 130,
-    "total_coupon_num": 4000
-  },
-  "1117": {
-    "coupon_id": 67551,
-    "coupon_name": "15元瑞隆源品牌商品券",
-    "brand_name": "RUILON(瑞隆源)",
-    "brand_id": "1117",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 298,
-    "total_coupon_num": 4000
-  },
-  "12685": {
-    "coupon_id": 67560,
-    "coupon_name": "15元索瑞达品牌商品券",
-    "brand_name": "SOREDE(索瑞达)",
-    "brand_id": "12685",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 274,
-    "total_coupon_num": 4000
-  },
-  "12518": {
-    "coupon_id": 67562,
-    "coupon_name": "15元洺太电子品牌商品券",
-    "brand_name": "suntek(洺太电子)",
-    "brand_id": "12518",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 266,
-    "total_coupon_num": 4000
-  },
-  "12247": {
-    "coupon_id": 67564,
-    "coupon_name": "15元绍鑫品牌商品券",
-    "brand_name": "SURGING(绍鑫)",
-    "brand_id": "12247",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 265,
-    "total_coupon_num": 4000
-  },
-  "16094": {
-    "coupon_id": 67566,
-    "coupon_name": "<品牌新人>15元拓电半导体品牌商品券",
-    "brand_name": "TDSEMIC(拓电半导体)",
-    "brand_id": "16094",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 83,
-    "total_coupon_num": 4000
-  },
-  "16038": {
-    "coupon_id": 67569,
-    "coupon_name": "15元钍地半导体品牌商品券",
-    "brand_name": "Tudi(钍地半导体)",
-    "brand_id": "16038",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 278,
-    "total_coupon_num": 4000
-  },
-  "12761": {
-    "coupon_id": 67572,
-    "coupon_name": "15元伟烽品牌商品券",
-    "brand_name": "WF(伟烽)",
-    "brand_id": "12761",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 246,
-    "total_coupon_num": 4000
-  },
-  "15171": {
-    "coupon_id": 67574,
-    "coupon_name": "15元格林柏品牌商品券",
-    "brand_name": "WingTAT(格林柏)",
-    "brand_id": "15171",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 258,
-    "total_coupon_num": 4000
-  },
-  "15349": {
-    "coupon_id": 67578,
-    "coupon_name": "15元国硅集成品牌商品券",
-    "brand_name": "WXNSIC(国硅集成)",
-    "brand_id": "15349",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 259,
-    "total_coupon_num": 4000
-  },
-  "15584": {
-    "coupon_id": 67580,
-    "coupon_name": "15元芯伯乐品牌商品券",
-    "brand_name": "XBLW(芯伯乐)",
-    "brand_id": "15584",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "11758": {
-    "coupon_id": 67582,
-    "coupon_name": "15元芯鼎盛品牌商品券",
-    "brand_name": "XDS(芯鼎盛)",
-    "brand_id": "11758",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 289,
-    "total_coupon_num": 4000
-  },
-  "11722": {
-    "coupon_id": 67584,
-    "coupon_name": "15元中国星坤品牌商品券",
-    "brand_name": "XKB Connection(中国星坤)",
-    "brand_id": "11722",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "17409": {
-    "coupon_id": 67586,
-    "coupon_name": "15元新锐品牌商品券",
-    "brand_name": "XNRUSEMI(新锐)",
-    "brand_id": "17409",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "15535": {
-    "coupon_id": 67588,
-    "coupon_name": "15元讯答品牌商品券",
-    "brand_name": "XUNDA(讯答)",
-    "brand_id": "15535",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 278,
-    "total_coupon_num": 4000
-  },
-  "15593": {
-    "coupon_id": 67590,
-    "coupon_name": "15元辛译品牌商品券",
-    "brand_name": "XYECONN(辛译)",
-    "brand_id": "15593",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 291,
-    "total_coupon_num": 4000
-  },
-  "1181": {
-    "coupon_id": 67592,
-    "coupon_name": "15元雅晶鑫品牌商品券",
-    "brand_name": "YJX(雅晶鑫)",
-    "brand_id": "1181",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 277,
-    "total_coupon_num": 4000
-  },
-  "12165": {
-    "coupon_id": 67596,
-    "coupon_name": "15元元迪品牌商品券",
-    "brand_name": "Yuandi(元迪)",
-    "brand_id": "12165",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 272,
-    "total_coupon_num": 4000
-  },
-  "26864": {
-    "coupon_id": 67598,
-    "coupon_name": "15元宇文发品牌商品券",
-    "brand_name": "YWF(宇文发)",
-    "brand_id": "26864",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 254,
-    "total_coupon_num": 4000
-  },
-  "12475": {
-    "coupon_id": 67602,
-    "coupon_name": "15元增益品牌商品券",
-    "brand_name": "ZE(增益)",
-    "brand_id": "12475",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 287,
-    "total_coupon_num": 4000
-  },
-  "13493": {
-    "coupon_id": 67604,
-    "coupon_name": "15元正芯品牌商品券",
-    "brand_name": "Zhengxin(正芯)",
-    "brand_id": "13493",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 296,
-    "total_coupon_num": 4000
-  },
-  "947": {
-    "coupon_id": 67609,
-    "coupon_name": "15元韩国韩荣品牌商品券",
-    "brand_name": "韩国韩荣",
-    "brand_id": "947",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 300,
-    "total_coupon_num": 4000
-  },
-  "11735": {
-    "coupon_id": 67610,
-    "coupon_name": "15元精拓金品牌商品券",
-    "brand_name": "精拓金",
-    "brand_id": "11735",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 267,
-    "total_coupon_num": 4000
-  },
-  "12454": {
-    "coupon_id": 67613,
-    "coupon_name": "15元众驰电子品牌商品券",
-    "brand_name": "众驰电子",
-    "brand_id": "12454",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 251,
-    "total_coupon_num": 4000
-  },
-  "18552": {
-    "coupon_id": 67614,
-    "coupon_name": "15元宝特品牌商品券",
-    "brand_name": "BAOTER(宝特)",
-    "brand_id": "18552",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 277,
-    "total_coupon_num": 4000
-  },
-  "12737": {
-    "coupon_id": 67615,
-    "coupon_name": "15元博众电气品牌商品券",
-    "brand_name": "BZCN(博众电气)",
-    "brand_id": "12737",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 266,
-    "total_coupon_num": 4000
-  },
-  "12689": {
-    "coupon_id": 67618,
-    "coupon_name": "<品牌新人>15元创基品牌商品券",
-    "brand_name": "CBI(创基)",
-    "brand_id": "12689",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 138,
-    "total_coupon_num": 4000
-  },
-  "12162": {
-    "coupon_id": 67620,
-    "coupon_name": "15元康森斯克品牌商品券",
-    "brand_name": "Consensic(康森斯克)",
-    "brand_id": "12162",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 245,
-    "total_coupon_num": 4000
-  },
-  "27484": {
-    "coupon_id": 67621,
-    "coupon_name": "15元元精技术品牌商品券",
-    "brand_name": "CPT(元精技术)",
-    "brand_id": "27484",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 240,
-    "total_coupon_num": 4000
-  },
-  "27439": {
-    "coupon_id": 67622,
-    "coupon_name": "15元科优达品牌商品券",
-    "brand_name": "DGKYD(科优达)",
-    "brand_id": "27439",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 247,
-    "total_coupon_num": 4000
-  },
-  "15598": {
-    "coupon_id": 67623,
-    "coupon_name": "15元钿威科技品牌商品券",
-    "brand_name": "DIANWEI(钿威科技)",
-    "brand_id": "15598",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 238,
-    "total_coupon_num": 4000
-  },
-  "15481": {
-    "coupon_id": 67624,
-    "coupon_name": "<品牌新人>15元华龙品牌商品券",
-    "brand_name": "Dragonstate(华龙)",
-    "brand_id": "15481",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 118,
-    "total_coupon_num": 4000
-  },
-  "11933": {
-    "coupon_id": 67625,
-    "coupon_name": "15元骏晔科技品牌商品券",
-    "brand_name": "DreamLNK(骏晔科技)",
-    "brand_id": "11933",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 256,
-    "total_coupon_num": 3000
-  },
-  "857": {
-    "coupon_id": 67627,
-    "coupon_name": "<商城新人>15元屹晶微品牌商品券",
-    "brand_name": "EG(屹晶微)",
-    "brand_id": "857",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 5,
-    "total_coupon_num": 4000
-  },
-  "15732": {
-    "coupon_id": 67628,
-    "coupon_name": "15元四方杰芯品牌商品券",
-    "brand_name": "Full-Way(四方杰芯)",
-    "brand_id": "15732",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 254,
-    "total_coupon_num": 4000
-  },
-  "11866": {
-    "coupon_id": 67629,
-    "coupon_name": "15元汇智品牌商品券",
-    "brand_name": "GDHUIZHI(汇智)",
-    "brand_id": "11866",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 252,
-    "total_coupon_num": 4000
-  },
-  "13175": {
-    "coupon_id": 67632,
-    "coupon_name": "15元深圳汉芯品牌商品券",
-    "brand_name": "HGC(深圳汉芯)",
-    "brand_id": "13175",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 299,
-    "total_coupon_num": 4000
-  },
-  "18884": {
-    "coupon_id": 67633,
-    "coupon_name": "15元辉焕品牌商品券",
-    "brand_name": "HH(辉焕)",
-    "brand_id": "18884",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 244,
-    "total_coupon_num": 4000
-  },
-  "11741": {
-    "coupon_id": 67634,
-    "coupon_name": "<品牌新人>15元智芯品牌商品券",
-    "brand_name": "Hichips(智芯)",
-    "brand_id": "11741",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 141,
-    "total_coupon_num": 4000
-  },
-  "12450": {
-    "coupon_id": 67636,
-    "coupon_name": "<品牌新人>15元宏业品牌商品券",
-    "brand_name": "HYHONGYEX(宏业)",
-    "brand_id": "12450",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 155,
-    "total_coupon_num": 1000
-  },
-  "11772": {
-    "coupon_id": 67637,
-    "coupon_name": "<品牌新人>15元英锐芯品牌商品券",
-    "brand_name": "IDCHIP(英锐芯)",
-    "brand_id": "11772",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 161,
-    "total_coupon_num": 4000
-  },
-  "15617": {
-    "coupon_id": 67638,
-    "coupon_name": "15元键富品牌商品券",
-    "brand_name": "jianfu(键富)",
-    "brand_id": "15617",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 249,
-    "total_coupon_num": 4000
-  },
-  "11914": {
-    "coupon_id": 67640,
-    "coupon_name": "<品牌新人>15元科信品牌商品券",
-    "brand_name": "KEXIN(科信)",
-    "brand_id": "11914",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 144,
-    "total_coupon_num": 4000
-  },
-  "23848": {
-    "coupon_id": 67641,
-    "coupon_name": "15元联晟欣品牌商品券",
-    "brand_name": "LCKELEC(联晟欣)",
-    "brand_id": "23848",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 254,
-    "total_coupon_num": 4000
-  },
-  "12535": {
-    "coupon_id": 67642,
-    "coupon_name": "<品牌新人>15元立得品牌商品券",
-    "brand_name": "LEADER(立得)",
-    "brand_id": "12535",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 148,
-    "total_coupon_num": 4000
-  },
-  "15786": {
-    "coupon_id": 67643,
-    "coupon_name": "15元乐瓦微电子品牌商品券",
-    "brand_name": "Lewa Micro(乐瓦微电子)",
-    "brand_id": "15786",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 274,
-    "total_coupon_num": 4000
-  },
-  "15265": {
-    "coupon_id": 67644,
-    "coupon_name": "15元莱特品牌商品券",
-    "brand_name": "LIGHT(莱特)",
-    "brand_id": "15265",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 250,
-    "total_coupon_num": 4000
-  },
-  "15187": {
-    "coupon_id": 67645,
-    "coupon_name": "15元迈旭品牌商品券",
-    "brand_name": "MAX(迈旭)",
-    "brand_id": "15187",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 289,
+    "receive_customer_num": 196,
     "total_coupon_num": 4000
   },
   "12731": {
@@ -2446,7 +126,7 @@
     "brand_id": "12731",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 261,
+    "receive_customer_num": 468,
     "total_coupon_num": 4000
   },
   "14032": {
@@ -2456,7 +136,7 @@
     "brand_id": "14032",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 260,
+    "receive_customer_num": 445,
     "total_coupon_num": 4000
   },
   "11883": {
@@ -2466,7 +146,7 @@
     "brand_id": "11883",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 162,
+    "receive_customer_num": 284,
     "total_coupon_num": 4000
   },
   "16226": {
@@ -2476,7 +156,7 @@
     "brand_id": "16226",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 300,
+    "receive_customer_num": 515,
     "total_coupon_num": 4000
   },
   "18751": {
@@ -2486,7 +166,7 @@
     "brand_id": "18751",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 252,
+    "receive_customer_num": 427,
     "total_coupon_num": 4000
   },
   "12028": {
@@ -2496,7 +176,7 @@
     "brand_id": "12028",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 171,
+    "receive_customer_num": 300,
     "total_coupon_num": 4000
   },
   "12404": {
@@ -2506,7 +186,7 @@
     "brand_id": "12404",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 122,
+    "receive_customer_num": 219,
     "total_coupon_num": 1000
   },
   "11999": {
@@ -2516,7 +196,7 @@
     "brand_id": "11999",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 266,
+    "receive_customer_num": 439,
     "total_coupon_num": 4000
   },
   "12356": {
@@ -2526,7 +206,7 @@
     "brand_id": "12356",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 272,
+    "receive_customer_num": 458,
     "total_coupon_num": 4000
   },
   "13320": {
@@ -2536,7 +216,7 @@
     "brand_id": "13320",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 255,
+    "receive_customer_num": 423,
     "total_coupon_num": 4000
   },
   "15966": {
@@ -2546,7 +226,7 @@
     "brand_id": "15966",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 252,
+    "receive_customer_num": 416,
     "total_coupon_num": 4000
   },
   "12507": {
@@ -2556,7 +236,7 @@
     "brand_id": "12507",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 261,
+    "receive_customer_num": 424,
     "total_coupon_num": 4000
   },
   "12581": {
@@ -2566,7 +246,7 @@
     "brand_id": "12581",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 150,
+    "receive_customer_num": 249,
     "total_coupon_num": 4000
   },
   "27248": {
@@ -2576,7 +256,7 @@
     "brand_id": "27248",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 252,
+    "receive_customer_num": 412,
     "total_coupon_num": 4000
   },
   "13426": {
@@ -2586,7 +266,7 @@
     "brand_id": "13426",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 266,
+    "receive_customer_num": 430,
     "total_coupon_num": 4000
   },
   "15375": {
@@ -2596,7 +276,7 @@
     "brand_id": "15375",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 247,
+    "receive_customer_num": 405,
     "total_coupon_num": 4000
   },
   "11964": {
@@ -2606,7 +286,7 @@
     "brand_id": "11964",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 300,
+    "receive_customer_num": 519,
     "total_coupon_num": 4000
   },
   "15555": {
@@ -2616,7 +296,7 @@
     "brand_id": "15555",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 271,
+    "receive_customer_num": 442,
     "total_coupon_num": 4000
   },
   "11439": {
@@ -2626,7 +306,7 @@
     "brand_id": "11439",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 300,
+    "receive_customer_num": 588,
     "total_coupon_num": 4000
   },
   "16624": {
@@ -2636,7 +316,7 @@
     "brand_id": "16624",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 287,
+    "receive_customer_num": 490,
     "total_coupon_num": 4000
   },
   "13024": {
@@ -2646,7 +326,7 @@
     "brand_id": "13024",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 115,
+    "receive_customer_num": 196,
     "total_coupon_num": 4000
   },
   "18832": {
@@ -2656,7 +336,7 @@
     "brand_id": "18832",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 274,
+    "receive_customer_num": 446,
     "total_coupon_num": 4000
   },
   "27394": {
@@ -2666,7 +346,7 @@
     "brand_id": "27394",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 240,
+    "receive_customer_num": 394,
     "total_coupon_num": 4000
   },
   "11630": {
@@ -2676,7 +356,7 @@
     "brand_id": "11630",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 258,
+    "receive_customer_num": 428,
     "total_coupon_num": 4000
   },
   "12464": {
@@ -2686,7 +366,7 @@
     "brand_id": "12464",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 236,
+    "receive_customer_num": 384,
     "total_coupon_num": 4000
   },
   "11440": {
@@ -2696,7 +376,7 @@
     "brand_id": "11440",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 300,
+    "receive_customer_num": 496,
     "total_coupon_num": 3000
   },
   "12164": {
@@ -2706,7 +386,7 @@
     "brand_id": "12164",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 269,
+    "receive_customer_num": 450,
     "total_coupon_num": 4000
   },
   "13025": {
@@ -2716,7 +396,7 @@
     "brand_id": "13025",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 124,
+    "receive_customer_num": 197,
     "total_coupon_num": 4000
   },
   "15272": {
@@ -2726,7 +406,7 @@
     "brand_id": "15272",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 247,
+    "receive_customer_num": 409,
     "total_coupon_num": 4000
   },
   "11739": {
@@ -2736,7 +416,7 @@
     "brand_id": "11739",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 171,
+    "receive_customer_num": 272,
     "total_coupon_num": 4000
   },
   "11870": {
@@ -2746,7 +426,7 @@
     "brand_id": "11870",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 266,
+    "receive_customer_num": 440,
     "total_coupon_num": 4000
   },
   "13369": {
@@ -2756,7 +436,7 @@
     "brand_id": "13369",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 256,
+    "receive_customer_num": 421,
     "total_coupon_num": 4000
   },
   "11876": {
@@ -2766,8 +446,2328 @@
     "brand_id": "11876",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 140,
+    "receive_customer_num": 229,
     "total_coupon_num": 1000
+  },
+  "24911": {
+    "coupon_id": 67712,
+    "coupon_name": "<品牌新人>15元桂光光电品牌商品券",
+    "brand_name": "Guiguang light(桂光光电)",
+    "brand_id": "24911",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 159,
+    "total_coupon_num": 4000
+  },
+  "832": {
+    "coupon_id": 67486,
+    "coupon_name": "<品牌新人>15元航顺品牌商品券",
+    "brand_name": "HK(航顺)",
+    "brand_id": "832",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 240,
+    "total_coupon_num": 4000
+  },
+  "11930": {
+    "coupon_id": 67083,
+    "coupon_name": "25元米客方德品牌商品券",
+    "brand_name": "MK(米客方德)",
+    "brand_id": "11930",
+    "min_order_amount": 26.0,
+    "coupon_amount": 25.0,
+    "receive_customer_num": 408,
+    "total_coupon_num": 4000
+  },
+  "16003": {
+    "coupon_id": 67189,
+    "coupon_name": "25元技象科技品牌商品券",
+    "brand_name": "techphant(技象科技)",
+    "brand_id": "16003",
+    "min_order_amount": 26.0,
+    "coupon_amount": 25.0,
+    "receive_customer_num": 388,
+    "total_coupon_num": 4000
+  },
+  "18603": {
+    "coupon_id": 67619,
+    "coupon_name": "25元创粤品牌商品券",
+    "brand_name": "CHUANGYUE(创粤)",
+    "brand_id": "18603",
+    "min_order_amount": 26.0,
+    "coupon_amount": 25.0,
+    "receive_customer_num": 447,
+    "total_coupon_num": 4000
+  },
+  "12460": {
+    "coupon_id": 67639,
+    "coupon_name": "25元捷容品牌商品券",
+    "brand_name": "JIERONG(捷容)",
+    "brand_id": "12460",
+    "min_order_amount": 26.0,
+    "coupon_amount": 25.0,
+    "receive_customer_num": 477,
+    "total_coupon_num": 4000
+  },
+  "15188": {
+    "coupon_id": 67003,
+    "coupon_name": "20元广东场效应半导体品牌商品券",
+    "brand_name": "Cmos(广东场效应半导体)",
+    "brand_id": "15188",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 467,
+    "total_coupon_num": 4000
+  },
+  "12635": {
+    "coupon_id": 67024,
+    "coupon_name": "20元富港品牌商品券",
+    "brand_name": "FG(富港)",
+    "brand_id": "12635",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 471,
+    "total_coupon_num": 4000
+  },
+  "13437": {
+    "coupon_id": 67043,
+    "coupon_name": "20元华轩阳电子品牌商品券",
+    "brand_name": "HXY MOSFET(华轩阳电子)",
+    "brand_id": "13437",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 638,
+    "total_coupon_num": 4000
+  },
+  "11898": {
+    "coupon_id": 67057,
+    "coupon_name": "20元凯越翔品牌商品券",
+    "brand_name": "KYX(凯越翔)",
+    "brand_id": "11898",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 452,
+    "total_coupon_num": 4000
+  },
+  "16049": {
+    "coupon_id": 67071,
+    "coupon_name": "<品牌新人>20元元磁品牌商品券",
+    "brand_name": "Magnetsyc(元磁)",
+    "brand_id": "16049",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 221,
+    "total_coupon_num": 4000
+  },
+  "365": {
+    "coupon_id": 67077,
+    "coupon_name": "<品牌新人>20元美铼品牌商品券",
+    "brand_name": "MetalLions(美铼)",
+    "brand_id": "365",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 194,
+    "total_coupon_num": 4000
+  },
+  "11761": {
+    "coupon_id": 67095,
+    "coupon_name": "<品牌新人>20元开步睿思品牌商品券",
+    "brand_name": "RESI(开步睿思)",
+    "brand_id": "11761",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 264,
+    "total_coupon_num": 4000
+  },
+  "13306": {
+    "coupon_id": 67214,
+    "coupon_name": "20元易川品牌商品券",
+    "brand_name": "YLPTEC(易川)",
+    "brand_id": "13306",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 519,
+    "total_coupon_num": 4000
+  },
+  "27131": {
+    "coupon_id": 67232,
+    "coupon_name": "20元领晨品牌商品券",
+    "brand_name": "领晨",
+    "brand_id": "27131",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 452,
+    "total_coupon_num": 4000
+  },
+  "11854": {
+    "coupon_id": 67398,
+    "coupon_name": "20元宝乘品牌商品券",
+    "brand_name": "baocheng(宝乘)",
+    "brand_id": "11854",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 469,
+    "total_coupon_num": 4000
+  },
+  "12606": {
+    "coupon_id": 67426,
+    "coupon_name": "20元比诺星品牌商品券",
+    "brand_name": "BNstar(比诺星)",
+    "brand_id": "12606",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 441,
+    "total_coupon_num": 4000
+  },
+  "15453": {
+    "coupon_id": 67454,
+    "coupon_name": "20元易成品牌商品券",
+    "brand_name": "EVISUN(易成)",
+    "brand_id": "15453",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 487,
+    "total_coupon_num": 4000
+  },
+  "24398": {
+    "coupon_id": 67456,
+    "coupon_name": "20元高芯电子品牌商品券",
+    "brand_name": "FAUKU(高芯电子)",
+    "brand_id": "24398",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 455,
+    "total_coupon_num": 4000
+  },
+  "991": {
+    "coupon_id": 67492,
+    "coupon_name": "20元荣誉品牌商品券",
+    "brand_name": "HONOR(荣誉)",
+    "brand_id": "991",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 518,
+    "total_coupon_num": 4000
+  },
+  "11956": {
+    "coupon_id": 67526,
+    "coupon_name": "20元连线电子品牌商品券",
+    "brand_name": "LX(连线电子)",
+    "brand_id": "11956",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 433,
+    "total_coupon_num": 4000
+  },
+  "11955": {
+    "coupon_id": 67556,
+    "coupon_name": "20元首韩品牌商品券",
+    "brand_name": "SHOU HAN(首韩)",
+    "brand_id": "11955",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 656,
+    "total_coupon_num": 4000
+  },
+  "941": {
+    "coupon_id": 67577,
+    "coupon_name": "20元微硕品牌指定类目商品券",
+    "brand_name": "WINSOK(微硕)",
+    "brand_id": "941",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 478,
+    "total_coupon_num": 4000
+  },
+  "18673": {
+    "coupon_id": 67594,
+    "coupon_name": "20元佑驰品牌商品券",
+    "brand_name": "YOUCHI(佑驰)",
+    "brand_id": "18673",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 453,
+    "total_coupon_num": 4000
+  },
+  "25059": {
+    "coupon_id": 67616,
+    "coupon_name": "20元加安电子品牌商品券",
+    "brand_name": "Cansec Wireless(加安电子)",
+    "brand_id": "25059",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 432,
+    "total_coupon_num": 4000
+  },
+  "15353": {
+    "coupon_id": 67617,
+    "coupon_name": "<品牌新人>20元正成品牌商品券",
+    "brand_name": "CAZN(正成)",
+    "brand_id": "15353",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 292,
+    "total_coupon_num": 4000
+  },
+  "12362": {
+    "coupon_id": 67658,
+    "coupon_name": "20元微尔品牌商品券",
+    "brand_name": "WIER(微尔)",
+    "brand_id": "12362",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 448,
+    "total_coupon_num": 2000
+  },
+  "462": {
+    "coupon_id": 67666,
+    "coupon_name": "20元台湾陆海品牌商品券",
+    "brand_name": "台湾陆海",
+    "brand_id": "462",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 450,
+    "total_coupon_num": 4000
+  },
+  "13503": {
+    "coupon_id": 67674,
+    "coupon_name": "20元祥星电子品牌商品券",
+    "brand_name": "E-NETTR(祥星电子)",
+    "brand_id": "13503",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 433,
+    "total_coupon_num": 4000
+  },
+  "27539": {
+    "coupon_id": 67698,
+    "coupon_name": "20元兆达鑫品牌商品券",
+    "brand_name": "WTT(兆达鑫)",
+    "brand_id": "27539",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 439,
+    "total_coupon_num": 4000
+  },
+  "15352": {
+    "coupon_id": 67709,
+    "coupon_name": "<品牌新人>20元宏嘉诚品牌商品券",
+    "brand_name": "R+O(宏嘉诚)",
+    "brand_id": "15352",
+    "min_order_amount": 21.0,
+    "coupon_amount": 20.0,
+    "receive_customer_num": 132,
+    "total_coupon_num": 4000
+  },
+  "283": {
+    "coupon_id": 66885,
+    "coupon_name": "<品牌新人>15元MPS品牌商品券",
+    "brand_name": "MPS(芯源)",
+    "brand_id": "283",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 226,
+    "total_coupon_num": 1000
+  },
+  "15863": {
+    "coupon_id": 66981,
+    "coupon_name": "15元鼎容品牌商品券",
+    "brand_name": "ACMECON(鼎容)",
+    "brand_id": "15863",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 361,
+    "total_coupon_num": 4000
+  },
+  "15783": {
+    "coupon_id": 66987,
+    "coupon_name": "15元奥特品牌商品券",
+    "brand_name": "AOTE(奥特)",
+    "brand_id": "15783",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 384,
+    "total_coupon_num": 4000
+  },
+  "17375": {
+    "coupon_id": 66989,
+    "coupon_name": "15元先进光品牌商品券",
+    "brand_name": "APSEMI(先进光)",
+    "brand_id": "17375",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 353,
+    "total_coupon_num": 4000
+  },
+  "15538": {
+    "coupon_id": 66991,
+    "coupon_name": "15元博锡品牌商品券",
+    "brand_name": "Bossie(博锡)",
+    "brand_id": "15538",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 420,
+    "total_coupon_num": 4000
+  },
+  "12353": {
+    "coupon_id": 66993,
+    "coupon_name": "15元创都品牌商品券",
+    "brand_name": "CAX(创都)",
+    "brand_id": "12353",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 426,
+    "total_coupon_num": 4000
+  },
+  "12191": {
+    "coupon_id": 66995,
+    "coupon_name": "<商城新人>15元柯爱亚品牌商品券",
+    "brand_name": "ceaiya(柯爱亚)",
+    "brand_id": "12191",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 10,
+    "total_coupon_num": 4000
+  },
+  "17513": {
+    "coupon_id": 66997,
+    "coupon_name": "15元诚韬品牌商品券",
+    "brand_name": "ChengTao(诚韬)",
+    "brand_id": "17513",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 407,
+    "total_coupon_num": 4000
+  },
+  "11425": {
+    "coupon_id": 67001,
+    "coupon_name": "<品牌新人>15元长江微电品牌商品券",
+    "brand_name": "cjiang(长江微电)",
+    "brand_id": "11425",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 136,
+    "total_coupon_num": 4000
+  },
+  "11602": {
+    "coupon_id": 67007,
+    "coupon_name": "15元驰兴电感品牌商品券",
+    "brand_name": "Coilank(驰兴电感)",
+    "brand_id": "11602",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 444,
+    "total_coupon_num": 4000
+  },
+  "11570": {
+    "coupon_id": 67011,
+    "coupon_name": "15元德尔创品牌商品券",
+    "brand_name": "Dersonic(德尔创)",
+    "brand_id": "11570",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 405,
+    "total_coupon_num": 4000
+  },
+  "12428": {
+    "coupon_id": 67014,
+    "coupon_name": "15元德旭电子品牌商品券",
+    "brand_name": "DEXU(德旭电子)",
+    "brand_id": "12428",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 362,
+    "total_coupon_num": 4000
+  },
+  "12498": {
+    "coupon_id": 67015,
+    "coupon_name": "15元振宝佳品牌商品券",
+    "brand_name": "DMBJ(振宝佳)",
+    "brand_id": "12498",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 386,
+    "total_coupon_num": 4000
+  },
+  "18256": {
+    "coupon_id": 67017,
+    "coupon_name": "15元米朗电子品牌商品券",
+    "brand_name": "Econd(米朗电子)",
+    "brand_id": "18256",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 421,
+    "total_coupon_num": 4000
+  },
+  "13455": {
+    "coupon_id": 67020,
+    "coupon_name": "15元恒连品牌商品券",
+    "brand_name": "EVERCOM(恒连)",
+    "brand_id": "13455",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 343,
+    "total_coupon_num": 4000
+  },
+  "11681": {
+    "coupon_id": 67027,
+    "coupon_name": "15元旌芯半导体品牌商品券",
+    "brand_name": "GN(旌芯半导体)",
+    "brand_id": "11681",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 351,
+    "total_coupon_num": 4000
+  },
+  "12389": {
+    "coupon_id": 67029,
+    "coupon_name": "15元品赞品牌商品券",
+    "brand_name": "G-Switch(品赞)",
+    "brand_id": "12389",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 458,
+    "total_coupon_num": 4000
+  },
+  "14053": {
+    "coupon_id": 67033,
+    "coupon_name": "15元韩下品牌商品券",
+    "brand_name": "hanxia(韩下)",
+    "brand_id": "14053",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 535,
+    "total_coupon_num": 4000
+  },
+  "27312": {
+    "coupon_id": 67037,
+    "coupon_name": "15元和佳品牌商品券",
+    "brand_name": "HEGA(和佳)",
+    "brand_id": "27312",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 344,
+    "total_coupon_num": 4000
+  },
+  "16616": {
+    "coupon_id": 67039,
+    "coupon_name": "15元恒拓电子品牌商品券",
+    "brand_name": "Hengtuo(恒拓电子)",
+    "brand_id": "16616",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 350,
+    "total_coupon_num": 4000
+  },
+  "12706": {
+    "coupon_id": 67042,
+    "coupon_name": "15元海天芯品牌商品券",
+    "brand_name": "HTCSEMI(海天芯)",
+    "brand_id": "12706",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 452,
+    "total_coupon_num": 4000
+  },
+  "15503": {
+    "coupon_id": 67045,
+    "coupon_name": "<品牌新人>15元华宇品牌商品券",
+    "brand_name": "HYDZ(华宇)",
+    "brand_id": "15503",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 174,
+    "total_coupon_num": 4000
+  },
+  "11586": {
+    "coupon_id": 67047,
+    "coupon_name": "15元鸿源精密品牌商品券",
+    "brand_name": "HYP(鸿源精密)",
+    "brand_id": "11586",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 354,
+    "total_coupon_num": 1000
+  },
+  "11954": {
+    "coupon_id": 67049,
+    "coupon_name": "<品牌新人>15元健特品牌商品券",
+    "brand_name": "JETEKPS(健特)",
+    "brand_id": "11954",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 225,
+    "total_coupon_num": 4000
+  },
+  "12313": {
+    "coupon_id": 67051,
+    "coupon_name": "15元杰盛微品牌商品券",
+    "brand_name": "JSMSEMI(杰盛微)",
+    "brand_id": "12313",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 661,
+    "total_coupon_num": 4000
+  },
+  "13374": {
+    "coupon_id": 67053,
+    "coupon_name": "15元钜兴品牌商品券",
+    "brand_name": "JUXING(钜兴)",
+    "brand_id": "13374",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 445,
+    "total_coupon_num": 4000
+  },
+  "11478": {
+    "coupon_id": 67055,
+    "coupon_name": "<品牌新人>15元康奈克斯电气品牌商品券",
+    "brand_name": "KANGNEX(康奈克斯电气)",
+    "brand_id": "11478",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 202,
+    "total_coupon_num": 4000
+  },
+  "14041": {
+    "coupon_id": 67059,
+    "coupon_name": "15元蓝图微电品牌商品券",
+    "brand_name": "LanTu Micro(蓝图微电)",
+    "brand_id": "14041",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 415,
+    "total_coupon_num": 4000
+  },
+  "11948": {
+    "coupon_id": 67061,
+    "coupon_name": "15元雷卯电子品牌商品券",
+    "brand_name": "Leiditech(雷卯电子)",
+    "brand_id": "11948",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 421,
+    "total_coupon_num": 4000
+  },
+  "11743": {
+    "coupon_id": 67064,
+    "coupon_name": "15元鲁光品牌商品券",
+    "brand_name": "LGE(鲁光)",
+    "brand_id": "11743",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 486,
+    "total_coupon_num": 4000
+  },
+  "12139": {
+    "coupon_id": 67065,
+    "coupon_name": "15元里阳半导体品牌商品券",
+    "brand_name": "Liown(里阳半导体)",
+    "brand_id": "12139",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 427,
+    "total_coupon_num": 4000
+  },
+  "15464": {
+    "coupon_id": 67067,
+    "coupon_name": "15元陆特品牌商品券",
+    "brand_name": "LUTE(陆特)",
+    "brand_id": "15464",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 488,
+    "total_coupon_num": 4000
+  },
+  "15920": {
+    "coupon_id": 67069,
+    "coupon_name": "15元灵星芯微品牌商品券",
+    "brand_name": "LX(灵星芯微)",
+    "brand_id": "15920",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 479,
+    "total_coupon_num": 4000
+  },
+  "15340": {
+    "coupon_id": 67075,
+    "coupon_name": "15元兆星品牌商品券",
+    "brand_name": "Megastar(兆星)",
+    "brand_id": "15340",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 516,
+    "total_coupon_num": 4000
+  },
+  "12131": {
+    "coupon_id": 67079,
+    "coupon_name": "15元毫欧品牌商品券",
+    "brand_name": "Milliohm(毫欧)",
+    "brand_id": "12131",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 580,
+    "total_coupon_num": 4000
+  },
+  "11880": {
+    "coupon_id": 67082,
+    "coupon_name": "15元明硕品牌商品券",
+    "brand_name": "MINTRON(明硕)",
+    "brand_id": "11880",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 430,
+    "total_coupon_num": 4000
+  },
+  "15356": {
+    "coupon_id": 67085,
+    "coupon_name": "15元纽航品牌商品券",
+    "brand_name": "NH(纽航)",
+    "brand_id": "15356",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 439,
+    "total_coupon_num": 4000
+  },
+  "17208": {
+    "coupon_id": 67089,
+    "coupon_name": "15元徕飞品牌商品券",
+    "brand_name": "Nyfea(徕飞)",
+    "brand_id": "17208",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 455,
+    "total_coupon_num": 4000
+  },
+  "12580": {
+    "coupon_id": 67091,
+    "coupon_name": "15元欧思科品牌商品券",
+    "brand_name": "OPSCO(欧思科)",
+    "brand_id": "12580",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 185,
+    "total_coupon_num": 2000
+  },
+  "15768": {
+    "coupon_id": 67097,
+    "coupon_name": "15元瑞鑫品牌商品券",
+    "brand_name": "ReSine PS(瑞鑫)",
+    "brand_id": "15768",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 394,
+    "total_coupon_num": 4000
+  },
+  "17425": {
+    "coupon_id": 67103,
+    "coupon_name": "15元升阳品牌商品券",
+    "brand_name": "SHENGYANG(升阳)",
+    "brand_id": "17425",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 462,
+    "total_coupon_num": 4000
+  },
+  "1138": {
+    "coupon_id": 67105,
+    "coupon_name": "<品牌新人>15元时科品牌商品券",
+    "brand_name": "SHIKUES(时科)",
+    "brand_id": "1138",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 182,
+    "total_coupon_num": 4000
+  },
+  "15945": {
+    "coupon_id": 67107,
+    "coupon_name": "15元矽普品牌商品券",
+    "brand_name": "Siliup(矽普)",
+    "brand_id": "15945",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 500,
+    "total_coupon_num": 4000
+  },
+  "12572": {
+    "coupon_id": 67109,
+    "coupon_name": "15元SM Switch品牌商品券",
+    "brand_name": "SM Switch",
+    "brand_id": "12572",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 408,
+    "total_coupon_num": 4000
+  },
+  "1218": {
+    "coupon_id": 67111,
+    "coupon_name": "15元硕方品牌商品券",
+    "brand_name": "SOFNG(硕方)",
+    "brand_id": "1218",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 433,
+    "total_coupon_num": 4000
+  },
+  "1056": {
+    "coupon_id": 67115,
+    "coupon_name": "15元圣融达品牌商品券",
+    "brand_name": "SRD(圣融达)",
+    "brand_id": "1056",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 432,
+    "total_coupon_num": 4000
+  },
+  "11597": {
+    "coupon_id": 67117,
+    "coupon_name": "15元松田品牌商品券",
+    "brand_name": "STE(松田)",
+    "brand_id": "11597",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 465,
+    "total_coupon_num": 4000
+  },
+  "1195": {
+    "coupon_id": 67119,
+    "coupon_name": "<品牌新人>15元森美特品牌商品券",
+    "brand_name": "SUNMATE(森美特)",
+    "brand_id": "1195",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 216,
+    "total_coupon_num": 4000
+  },
+  "12612": {
+    "coupon_id": 67181,
+    "coupon_name": "15元国晶微半导体品牌商品券",
+    "brand_name": "SUPSiC(国晶微半导体)",
+    "brand_id": "12612",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 431,
+    "total_coupon_num": 4000
+  },
+  "11353": {
+    "coupon_id": 67183,
+    "coupon_name": "15元顺翔诺品牌商品券",
+    "brand_name": "SXN(顺翔诺)",
+    "brand_id": "11353",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 472,
+    "total_coupon_num": 4000
+  },
+  "13178": {
+    "coupon_id": 67186,
+    "coupon_name": "15元台冠电子品牌商品券",
+    "brand_name": "TDD(台冠电子)",
+    "brand_id": "13178",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 414,
+    "total_coupon_num": 4000
+  },
+  "12241": {
+    "coupon_id": 67188,
+    "coupon_name": "15元台舟品牌商品券",
+    "brand_name": "TECH PUBLIC(台舟)",
+    "brand_id": "12241",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 630,
+    "total_coupon_num": 4000
+  },
+  "11939": {
+    "coupon_id": 67191,
+    "coupon_name": "<品牌新人>15元信安品牌商品券",
+    "brand_name": "Truesemi(信安)",
+    "brand_id": "11939",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 256,
+    "total_coupon_num": 4000
+  },
+  "12297": {
+    "coupon_id": 67193,
+    "coupon_name": "15元拓展光电品牌商品券",
+    "brand_name": "TUOZHAN(拓展光电)",
+    "brand_id": "12297",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 460,
+    "total_coupon_num": 4000
+  },
+  "12376": {
+    "coupon_id": 67196,
+    "coupon_name": "15元迪嘉品牌商品券",
+    "brand_name": "TWGMC(迪嘉)",
+    "brand_id": "12376",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 472,
+    "total_coupon_num": 4000
+  },
+  "12006": {
+    "coupon_id": 67197,
+    "coupon_name": "15元友贸品牌商品券",
+    "brand_name": "UMaxconn(友贸)",
+    "brand_id": "12006",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 401,
+    "total_coupon_num": 4000
+  },
+  "12469": {
+    "coupon_id": 67201,
+    "coupon_name": "15元成兴光品牌商品券",
+    "brand_name": "XINGLIGHT(成兴光)",
+    "brand_id": "12469",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 581,
+    "total_coupon_num": 4000
+  },
+  "15267": {
+    "coupon_id": 67203,
+    "coupon_name": "15元祥如品牌商品券",
+    "brand_name": "XR(祥如)",
+    "brand_id": "15267",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 496,
+    "total_coupon_num": 4000
+  },
+  "11687": {
+    "coupon_id": 67206,
+    "coupon_name": "15元讯普品牌商品券",
+    "brand_name": "XUNPU(讯普)",
+    "brand_id": "11687",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 568,
+    "total_coupon_num": 4000
+  },
+  "12510": {
+    "coupon_id": 67209,
+    "coupon_name": "<品牌新人>15元佑风微品牌商品券",
+    "brand_name": "YFW(佑风微)",
+    "brand_id": "12510",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 189,
+    "total_coupon_num": 4000
+  },
+  "11837": {
+    "coupon_id": 67211,
+    "coupon_name": "<品牌新人>15元益嘉源品牌商品券",
+    "brand_name": "YJYCOIN(益嘉源)",
+    "brand_id": "11837",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 186,
+    "total_coupon_num": 4000
+  },
+  "966": {
+    "coupon_id": 67216,
+    "coupon_name": "<品牌新人>15元国星光电品牌商品券",
+    "brand_name": "国星光电",
+    "brand_id": "966",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 159,
+    "total_coupon_num": 4000
+  },
+  "27311": {
+    "coupon_id": 67220,
+    "coupon_name": "15元合肥智感品牌指定类目商品券",
+    "brand_name": "合肥智感",
+    "brand_id": "27311",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 375,
+    "total_coupon_num": 4000
+  },
+  "13447": {
+    "coupon_id": 67223,
+    "coupon_name": "15元康深品牌商品券",
+    "brand_name": "康深",
+    "brand_id": "13447",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 393,
+    "total_coupon_num": 4000
+  },
+  "24412": {
+    "coupon_id": 67234,
+    "coupon_name": "15元晁禾品牌商品券",
+    "brand_name": "CCX(晁禾)",
+    "brand_id": "24412",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 408,
+    "total_coupon_num": 4000
+  },
+  "16239": {
+    "coupon_id": 67235,
+    "coupon_name": "15元创慧电子品牌商品券",
+    "brand_name": "CH(创慧电子)",
+    "brand_id": "16239",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 525,
+    "total_coupon_num": 2000
+  },
+  "15372": {
+    "coupon_id": 67236,
+    "coupon_name": "15元勤本品牌指定类目商品券",
+    "brand_name": "CHIN-BAN(勤本)",
+    "brand_id": "15372",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 388,
+    "total_coupon_num": 3000
+  },
+  "24904": {
+    "coupon_id": 67237,
+    "coupon_name": "15元芯涛微品牌商品券",
+    "brand_name": "chipfountain(芯涛微)",
+    "brand_id": "24904",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 374,
+    "total_coupon_num": 4000
+  },
+  "18591": {
+    "coupon_id": 67239,
+    "coupon_name": "15元铭易轩品牌指定类目商品券",
+    "brand_name": "DDY(德立)/MYX(铭易轩)",
+    "brand_id": "18591",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 381,
+    "total_coupon_num": 4000
+  },
+  "13157": {
+    "coupon_id": 67240,
+    "coupon_name": "<品牌新人>15元共模半导体品牌商品券",
+    "brand_name": "GONGMOSEMI(共模半导体)",
+    "brand_id": "13157",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 281,
+    "total_coupon_num": 4000
+  },
+  "25414": {
+    "coupon_id": 67241,
+    "coupon_name": "15元云睿品牌商品券",
+    "brand_name": "Gyunrui(云睿)",
+    "brand_id": "25414",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 425,
+    "total_coupon_num": 4000
+  },
+  "12515": {
+    "coupon_id": 67242,
+    "coupon_name": "15元霍尔微电子品牌商品券",
+    "brand_name": "Hallwee(霍尔微电子)",
+    "brand_id": "12515",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 398,
+    "total_coupon_num": 4000
+  },
+  "16923": {
+    "coupon_id": 67243,
+    "coupon_name": "15元豪帮高科品牌商品券",
+    "brand_name": "HBGK(豪帮高科)",
+    "brand_id": "16923",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 386,
+    "total_coupon_num": 4000
+  },
+  "13390": {
+    "coupon_id": 67245,
+    "coupon_name": "<品牌新人>15元芯声品牌商品券",
+    "brand_name": "HRE(芯声)",
+    "brand_id": "13390",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 133,
+    "total_coupon_num": 4000
+  },
+  "11537": {
+    "coupon_id": 67299,
+    "coupon_name": "<品牌新人>15元赢海品牌商品券",
+    "brand_name": "INGHAi(赢海)",
+    "brand_id": "11537",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 197,
+    "total_coupon_num": 4000
+  },
+  "11601": {
+    "coupon_id": 67300,
+    "coupon_name": "15元晶创和立品牌商品券",
+    "brand_name": "JCHL(晶创和立)",
+    "brand_id": "11601",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 395,
+    "total_coupon_num": 4000
+  },
+  "18554": {
+    "coupon_id": 67301,
+    "coupon_name": "15元晶力源品牌商品券",
+    "brand_name": "JLYE(晶力源)",
+    "brand_id": "18554",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 394,
+    "total_coupon_num": 4000
+  },
+  "18660": {
+    "coupon_id": 67302,
+    "coupon_name": "15元乔顿品牌商品券",
+    "brand_name": "JORDUN(乔顿)",
+    "brand_id": "18660",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 375,
+    "total_coupon_num": 4000
+  },
+  "12351": {
+    "coupon_id": 67305,
+    "coupon_name": "15元科或品牌商品券",
+    "brand_name": "KOHERelec(科或)",
+    "brand_id": "12351",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 395,
+    "total_coupon_num": 4000
+  },
+  "11973": {
+    "coupon_id": 67306,
+    "coupon_name": "15元科雅品牌商品券",
+    "brand_name": "KYET(科雅)",
+    "brand_id": "11973",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 463,
+    "total_coupon_num": 4000
+  },
+  "11995": {
+    "coupon_id": 67307,
+    "coupon_name": "<品牌新人>15元朗瑞品牌商品券",
+    "brand_name": "LR(朗瑞)",
+    "brand_id": "11995",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 212,
+    "total_coupon_num": 4000
+  },
+  "15257": {
+    "coupon_id": 67308,
+    "coupon_name": "15元蓝晶品牌商品券",
+    "brand_name": "Lucki(蓝晶)",
+    "brand_id": "15257",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 380,
+    "total_coupon_num": 4000
+  },
+  "15818": {
+    "coupon_id": 67309,
+    "coupon_name": "15元长兴品牌商品券",
+    "brand_name": "CX(长兴)",
+    "brand_id": "15818",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 393,
+    "total_coupon_num": 4000
+  },
+  "12133": {
+    "coupon_id": 67323,
+    "coupon_name": "15元尼博星品牌商品券",
+    "brand_name": "NYBOXING(尼博星)",
+    "brand_id": "12133",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 409,
+    "total_coupon_num": 4000
+  },
+  "11694": {
+    "coupon_id": 67327,
+    "coupon_name": "15元上海矽朋品牌商品券",
+    "brand_name": "Siproin(上海矽朋)",
+    "brand_id": "11694",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 455,
+    "total_coupon_num": 4000
+  },
+  "13181": {
+    "coupon_id": 67328,
+    "coupon_name": "<品牌新人>15元索斯特品牌商品券",
+    "brand_name": "SOSET(索斯特)",
+    "brand_id": "13181",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 238,
+    "total_coupon_num": 4000
+  },
+  "12586": {
+    "coupon_id": 67329,
+    "coupon_name": "15元斯瑞特品牌商品券",
+    "brand_name": "SRT(斯瑞特)",
+    "brand_id": "12586",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 375,
+    "total_coupon_num": 4000
+  },
+  "12547": {
+    "coupon_id": 67330,
+    "coupon_name": "15元德律风根品牌商品券",
+    "brand_name": "TFSS(德律风根)",
+    "brand_id": "12547",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 371,
+    "total_coupon_num": 4000
+  },
+  "11696": {
+    "coupon_id": 67331,
+    "coupon_name": "15元泰晶品牌商品券",
+    "brand_name": "TKD(泰晶)",
+    "brand_id": "11696",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 395,
+    "total_coupon_num": 4000
+  },
+  "11401": {
+    "coupon_id": 67354,
+    "coupon_name": "15元黄宝石品牌商品券",
+    "brand_name": "TOPAZCON(黄宝石)",
+    "brand_id": "11401",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 490,
+    "total_coupon_num": 3000
+  },
+  "11941": {
+    "coupon_id": 67355,
+    "coupon_name": "15元天源品牌商品券",
+    "brand_name": "TPOWER(天源)",
+    "brand_id": "11941",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 405,
+    "total_coupon_num": 4000
+  },
+  "12546": {
+    "coupon_id": 67356,
+    "coupon_name": "15元创捷品牌商品券",
+    "brand_name": "TROQ(创捷)",
+    "brand_id": "12546",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 400,
+    "total_coupon_num": 4000
+  },
+  "18304": {
+    "coupon_id": 67357,
+    "coupon_name": "<品牌新人>15元万盛品牌商品券",
+    "brand_name": "WALSON(万盛)",
+    "brand_id": "18304",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 233,
+    "total_coupon_num": 1000
+  },
+  "1250": {
+    "coupon_id": 67359,
+    "coupon_name": "15元worldsemi品牌商品券",
+    "brand_name": "worldsemi",
+    "brand_id": "1250",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 449,
+    "total_coupon_num": 4000
+  },
+  "18771": {
+    "coupon_id": 67360,
+    "coupon_name": "<品牌新人>15元兴华鑫品牌商品券",
+    "brand_name": "XHXDZ(兴华鑫)",
+    "brand_id": "18771",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 167,
+    "total_coupon_num": 4000
+  },
+  "12211": {
+    "coupon_id": 67361,
+    "coupon_name": "15元信路达品牌商品券",
+    "brand_name": "XINLUDA(信路达)",
+    "brand_id": "12211",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 434,
+    "total_coupon_num": 4000
+  },
+  "16031": {
+    "coupon_id": 67362,
+    "coupon_name": "15元旭茂微品牌商品券",
+    "brand_name": "XUMAO(旭茂微)",
+    "brand_id": "16031",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 410,
+    "total_coupon_num": 4000
+  },
+  "15465": {
+    "coupon_id": 67363,
+    "coupon_name": "15元宇熙精密品牌商品券",
+    "brand_name": "Yxcon(宇熙精密)",
+    "brand_id": "15465",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 402,
+    "total_coupon_num": 4000
+  },
+  "16617": {
+    "coupon_id": 67364,
+    "coupon_name": "15元温达电子品牌商品券",
+    "brand_name": "ZGWD(温达电子)",
+    "brand_id": "16617",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 389,
+    "total_coupon_num": 4000
+  },
+  "16268": {
+    "coupon_id": 67367,
+    "coupon_name": "<品牌新人>15元同晶品牌指定类目商品券",
+    "brand_name": "同晶",
+    "brand_id": "16268",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 219,
+    "total_coupon_num": 4000
+  },
+  "13155": {
+    "coupon_id": 67379,
+    "coupon_name": "<品牌新人>15元千如品牌商品券",
+    "brand_name": "ABC(千如)",
+    "brand_id": "13155",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 227,
+    "total_coupon_num": 4000
+  },
+  "11549": {
+    "coupon_id": 67382,
+    "coupon_name": "15元安邦品牌商品券",
+    "brand_name": "AnBon(安邦)",
+    "brand_id": "11549",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 402,
+    "total_coupon_num": 3000
+  },
+  "15280": {
+    "coupon_id": 67397,
+    "coupon_name": "15元爱普微品牌商品券",
+    "brand_name": "APV(爱普微)",
+    "brand_id": "15280",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 491,
+    "total_coupon_num": 4000
+  },
+  "12175": {
+    "coupon_id": 67423,
+    "coupon_name": "15元蝙蝠无线品牌商品券",
+    "brand_name": "BAT WIRELESS(蝙蝠无线)",
+    "brand_id": "12175",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 439,
+    "total_coupon_num": 4000
+  },
+  "11393": {
+    "coupon_id": 67428,
+    "coupon_name": "<品牌新人>15元伯恩半导体品牌商品券",
+    "brand_name": "BORN(伯恩半导体)",
+    "brand_id": "11393",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 173,
+    "total_coupon_num": 4000
+  },
+  "16108": {
+    "coupon_id": 67431,
+    "coupon_name": "15元宝讯品牌商品券",
+    "brand_name": "BXCONN(宝讯)",
+    "brand_id": "16108",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 444,
+    "total_coupon_num": 4000
+  },
+  "27055": {
+    "coupon_id": 67432,
+    "coupon_name": "15元今凯品牌商品券",
+    "brand_name": "CHK(今凯)",
+    "brand_id": "27055",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 372,
+    "total_coupon_num": 4000
+  },
+  "1262": {
+    "coupon_id": 67434,
+    "coupon_name": "<品牌新人>15元灿科盟品牌商品券",
+    "brand_name": "Ckmtw(灿科盟)",
+    "brand_id": "1262",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 185,
+    "total_coupon_num": 4000
+  },
+  "15742": {
+    "coupon_id": 67436,
+    "coupon_name": "15元中戈泰斗品牌商品券",
+    "brand_name": "cntitle(中戈泰斗)",
+    "brand_id": "15742",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 372,
+    "total_coupon_num": 4000
+  },
+  "1186": {
+    "coupon_id": 67438,
+    "coupon_name": "15元长运通品牌商品券",
+    "brand_name": "CYT(长运通)",
+    "brand_id": "1186",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 372,
+    "total_coupon_num": 4000
+  },
+  "13141": {
+    "coupon_id": 67441,
+    "coupon_name": "15元德立品牌指定类目商品券",
+    "brand_name": "DDY(德立)",
+    "brand_id": "13141",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 379,
+    "total_coupon_num": 4000
+  },
+  "13026": {
+    "coupon_id": 67442,
+    "coupon_name": "<品牌新人>15元德艺隆品牌商品券",
+    "brand_name": "DEALON(德艺隆)",
+    "brand_id": "13026",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 205,
+    "total_coupon_num": 4000
+  },
+  "15765": {
+    "coupon_id": 67444,
+    "coupon_name": "15元德利品牌商品券",
+    "brand_name": "DLL(德利)",
+    "brand_id": "15765",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 404,
+    "total_coupon_num": 4000
+  },
+  "16607": {
+    "coupon_id": 67446,
+    "coupon_name": "15元杜因特品牌商品券",
+    "brand_name": "DOINGTER(杜因特)",
+    "brand_id": "16607",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 465,
+    "total_coupon_num": 2000
+  },
+  "14038": {
+    "coupon_id": 67448,
+    "coupon_name": "15元静芯品牌商品券",
+    "brand_name": "ElecSuper(静芯)",
+    "brand_id": "14038",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 501,
+    "total_coupon_num": 4000
+  },
+  "27274": {
+    "coupon_id": 67450,
+    "coupon_name": "15元恩盛品牌商品券",
+    "brand_name": "ES(恩盛)",
+    "brand_id": "27274",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 383,
+    "total_coupon_num": 4000
+  },
+  "1207": {
+    "coupon_id": 67452,
+    "coupon_name": "<品牌新人>15元申风品牌商品券",
+    "brand_name": "everanalog(申风)",
+    "brand_id": "1207",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 227,
+    "total_coupon_num": 4000
+  },
+  "15954": {
+    "coupon_id": 67458,
+    "coupon_name": "15元富隆电子品牌商品券",
+    "brand_name": "FOLLON(富隆电子)",
+    "brand_id": "15954",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 449,
+    "total_coupon_num": 2000
+  },
+  "13045": {
+    "coupon_id": 67460,
+    "coupon_name": "15元富信品牌商品券",
+    "brand_name": "FOSAN(富捷/富信)",
+    "brand_id": "13045",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 495,
+    "total_coupon_num": 4000
+  },
+  "12406": {
+    "coupon_id": 67464,
+    "coupon_name": "15元富芯森美品牌商品券",
+    "brand_name": "FUXINSEMI(富芯森美)",
+    "brand_id": "12406",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 470,
+    "total_coupon_num": 4000
+  },
+  "18721": {
+    "coupon_id": 67466,
+    "coupon_name": "15元绿微品牌商品券",
+    "brand_name": "GMIC(绿微)",
+    "brand_id": "18721",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 459,
+    "total_coupon_num": 4000
+  },
+  "12245": {
+    "coupon_id": 67468,
+    "coupon_name": "15元固得沃克品牌商品券",
+    "brand_name": "GOODWORK(固得沃克)",
+    "brand_id": "12245",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 567,
+    "total_coupon_num": 4000
+  },
+  "18661": {
+    "coupon_id": 67470,
+    "coupon_name": "15元固电品牌商品券",
+    "brand_name": "GUDIAN(固电)",
+    "brand_id": "18661",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 392,
+    "total_coupon_num": 4000
+  },
+  "24427": {
+    "coupon_id": 67472,
+    "coupon_name": "15元国连品牌商品券",
+    "brand_name": "GUOCONN(国连)",
+    "brand_id": "24427",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 397,
+    "total_coupon_num": 4000
+  },
+  "12025": {
+    "coupon_id": 67474,
+    "coupon_name": "15元汉博品牌商品券",
+    "brand_name": "HANBO(汉博)",
+    "brand_id": "12025",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 461,
+    "total_coupon_num": 4000
+  },
+  "27487": {
+    "coupon_id": 67477,
+    "coupon_name": "15元华铸品牌商品券",
+    "brand_name": "Hawtry(华铸)",
+    "brand_id": "27487",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 382,
+    "total_coupon_num": 4000
+  },
+  "12732": {
+    "coupon_id": 67479,
+    "coupon_name": "15元华灿天禄品牌商品券",
+    "brand_name": "HCTL(华灿天禄)",
+    "brand_id": "12732",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 562,
+    "total_coupon_num": 4000
+  },
+  "13047": {
+    "coupon_id": 67480,
+    "coupon_name": "15元华德共创品牌商品券",
+    "brand_name": "HDGC(华德共创)",
+    "brand_id": "13047",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 423,
+    "total_coupon_num": 4000
+  },
+  "12343": {
+    "coupon_id": 67482,
+    "coupon_name": "15元赫尔半导体品牌商品券",
+    "brand_name": "HEERMICR(赫尔半导体)",
+    "brand_id": "12343",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 390,
+    "total_coupon_num": 4000
+  },
+  "15271": {
+    "coupon_id": 67484,
+    "coupon_name": "15元恒利泰品牌商品券",
+    "brand_name": "HenryTech(恒利泰)",
+    "brand_id": "15271",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 396,
+    "total_coupon_num": 4000
+  },
+  "17129": {
+    "coupon_id": 67488,
+    "coupon_name": "15元华明通品牌商品券",
+    "brand_name": "HMTCONN(华明通)",
+    "brand_id": "17129",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 401,
+    "total_coupon_num": 4000
+  },
+  "11834": {
+    "coupon_id": 67284,
+    "coupon_name": "15元华宇创品牌工业品券",
+    "brand_name": "HOAUC(华宇创)",
+    "brand_id": "11834",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 381,
+    "total_coupon_num": 2000
+  },
+  "13168": {
+    "coupon_id": 67496,
+    "coupon_name": "15元鸿瑞凯电子品牌商品券",
+    "brand_name": "HRK(鸿瑞凯电子)",
+    "brand_id": "13168",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 458,
+    "total_coupon_num": 4000
+  },
+  "15355": {
+    "coupon_id": 67498,
+    "coupon_name": "15元华昕品牌商品券",
+    "brand_name": "HUAXIN(华昕)",
+    "brand_id": "15355",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 393,
+    "total_coupon_num": 4000
+  },
+  "15462": {
+    "coupon_id": 67500,
+    "coupon_name": "15元安芯微半导体品牌商品券",
+    "brand_name": "ISOMICRON(安芯微半导体)",
+    "brand_id": "15462",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 380,
+    "total_coupon_num": 4000
+  },
+  "16697": {
+    "coupon_id": 67502,
+    "coupon_name": "<品牌新人>15元金比莱品牌商品券",
+    "brand_name": "JBL(金比莱)",
+    "brand_id": "16697",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 267,
+    "total_coupon_num": 4000
+  },
+  "11947": {
+    "coupon_id": 67504,
+    "coupon_name": "<品牌新人>15元晶光华品牌商品券",
+    "brand_name": "JGHC(晶光华)",
+    "brand_id": "11947",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 203,
+    "total_coupon_num": 4000
+  },
+  "18565": {
+    "coupon_id": 67506,
+    "coupon_name": "15元文章济美品牌商品券",
+    "brand_name": "JMEconn(文章济美)",
+    "brand_id": "18565",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 383,
+    "total_coupon_num": 4000
+  },
+  "15459": {
+    "coupon_id": 67508,
+    "coupon_name": "15元强生光电品牌商品券",
+    "brand_name": "JNJOPTO(强生光电)",
+    "brand_id": "15459",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 420,
+    "total_coupon_num": 4000
+  },
+  "349": {
+    "coupon_id": 67510,
+    "coupon_name": "15元钜硕电子品牌商品券",
+    "brand_name": "JS(钜硕电子)",
+    "brand_id": "349",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 478,
+    "total_coupon_num": 4000
+  },
+  "17201": {
+    "coupon_id": 67512,
+    "coupon_name": "15元晶泰达品牌商品券",
+    "brand_name": "JTD(晶泰达)",
+    "brand_id": "17201",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 386,
+    "total_coupon_num": 4000
+  },
+  "11647": {
+    "coupon_id": 67514,
+    "coupon_name": "<品牌新人>15元金航标品牌商品券",
+    "brand_name": "kinghelm(金航标)",
+    "brand_id": "11647",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 161,
+    "total_coupon_num": 1000
+  },
+  "12108": {
+    "coupon_id": 67517,
+    "coupon_name": "<品牌新人>15元科尼盛品牌商品券",
+    "brand_name": "KNSCHA(科尼盛)",
+    "brand_id": "12108",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 186,
+    "total_coupon_num": 4000
+  },
+  "15592": {
+    "coupon_id": 67518,
+    "coupon_name": "15元科泰普品牌商品券",
+    "brand_name": "KTP(科泰普)",
+    "brand_id": "15592",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 424,
+    "total_coupon_num": 4000
+  },
+  "12531": {
+    "coupon_id": 67522,
+    "coupon_name": "15元连盛品牌商品券",
+    "brand_name": "Liansheng(连盛)",
+    "brand_id": "12531",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 388,
+    "total_coupon_num": 2000
+  },
+  "15302": {
+    "coupon_id": 67524,
+    "coupon_name": "<品牌新人>15元聆麦声学品牌商品券",
+    "brand_name": "LinkMems(聆麦声学)",
+    "brand_id": "15302",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 244,
+    "total_coupon_num": 4000
+  },
+  "15466": {
+    "coupon_id": 67528,
+    "coupon_name": "<品牌新人>15元连欣科技品牌商品券",
+    "brand_name": "LX(连欣科技)",
+    "brand_id": "15466",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 193,
+    "total_coupon_num": 4000
+  },
+  "25051": {
+    "coupon_id": 67530,
+    "coupon_name": "15元连兴旺电子品牌商品券",
+    "brand_name": "LXWCONN(连兴旺电子)",
+    "brand_id": "25051",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 425,
+    "total_coupon_num": 4000
+  },
+  "11965": {
+    "coupon_id": 67537,
+    "coupon_name": "15元美华品牌商品券",
+    "brand_name": "MEIHUA(美华)",
+    "brand_id": "11965",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 408,
+    "total_coupon_num": 4000
+  },
+  "13052": {
+    "coupon_id": 67539,
+    "coupon_name": "15元迈诺斯品牌商品券",
+    "brand_name": "minos(迈诺斯)",
+    "brand_id": "13052",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 480,
+    "total_coupon_num": 4000
+  },
+  "15548": {
+    "coupon_id": 67540,
+    "coupon_name": "15元美禄科技品牌商品券",
+    "brand_name": "MP(美禄科技)",
+    "brand_id": "15548",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 433,
+    "total_coupon_num": 4000
+  },
+  "27130": {
+    "coupon_id": 67544,
+    "coupon_name": "15元信达兴品牌商品券",
+    "brand_name": "Powersi(信达兴)",
+    "brand_id": "27130",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 384,
+    "total_coupon_num": 4000
+  },
+  "12072": {
+    "coupon_id": 67546,
+    "coupon_name": "15元谱罗德品牌商品券",
+    "brand_name": "PROD(谱罗德)",
+    "brand_id": "12072",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 455,
+    "total_coupon_num": 4000
+  },
+  "13712": {
+    "coupon_id": 67548,
+    "coupon_name": "<品牌新人>15元正芯半导体品牌商品券",
+    "brand_name": "RealChip(正芯半导体)",
+    "brand_id": "13712",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 200,
+    "total_coupon_num": 4000
+  },
+  "1117": {
+    "coupon_id": 67551,
+    "coupon_name": "15元瑞隆源品牌商品券",
+    "brand_name": "RUILON(瑞隆源)",
+    "brand_id": "1117",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 449,
+    "total_coupon_num": 4000
+  },
+  "12685": {
+    "coupon_id": 67560,
+    "coupon_name": "15元索瑞达品牌商品券",
+    "brand_name": "SOREDE(索瑞达)",
+    "brand_id": "12685",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 410,
+    "total_coupon_num": 4000
+  },
+  "12518": {
+    "coupon_id": 67562,
+    "coupon_name": "15元洺太电子品牌商品券",
+    "brand_name": "suntek(洺太电子)",
+    "brand_id": "12518",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 399,
+    "total_coupon_num": 4000
+  },
+  "12247": {
+    "coupon_id": 67564,
+    "coupon_name": "15元绍鑫品牌商品券",
+    "brand_name": "SURGING(绍鑫)",
+    "brand_id": "12247",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 413,
+    "total_coupon_num": 4000
+  },
+  "16094": {
+    "coupon_id": 67566,
+    "coupon_name": "<品牌新人>15元拓电半导体品牌商品券",
+    "brand_name": "TDSEMIC(拓电半导体)",
+    "brand_id": "16094",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 149,
+    "total_coupon_num": 4000
+  },
+  "16038": {
+    "coupon_id": 67569,
+    "coupon_name": "15元钍地半导体品牌商品券",
+    "brand_name": "Tudi(钍地半导体)",
+    "brand_id": "16038",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 429,
+    "total_coupon_num": 4000
+  },
+  "12761": {
+    "coupon_id": 67572,
+    "coupon_name": "15元伟烽品牌商品券",
+    "brand_name": "WF(伟烽)",
+    "brand_id": "12761",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 376,
+    "total_coupon_num": 4000
+  },
+  "15171": {
+    "coupon_id": 67574,
+    "coupon_name": "15元格林柏品牌商品券",
+    "brand_name": "WingTAT(格林柏)",
+    "brand_id": "15171",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 390,
+    "total_coupon_num": 4000
+  },
+  "15349": {
+    "coupon_id": 67578,
+    "coupon_name": "15元国硅集成品牌商品券",
+    "brand_name": "WXNSIC(国硅集成)",
+    "brand_id": "15349",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 394,
+    "total_coupon_num": 4000
+  },
+  "15584": {
+    "coupon_id": 67580,
+    "coupon_name": "15元芯伯乐品牌商品券",
+    "brand_name": "XBLW(芯伯乐)",
+    "brand_id": "15584",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 530,
+    "total_coupon_num": 4000
+  },
+  "11758": {
+    "coupon_id": 67582,
+    "coupon_name": "15元芯鼎盛品牌商品券",
+    "brand_name": "XDS(芯鼎盛)",
+    "brand_id": "11758",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 431,
+    "total_coupon_num": 4000
+  },
+  "11722": {
+    "coupon_id": 67584,
+    "coupon_name": "15元中国星坤品牌商品券",
+    "brand_name": "XKB Connection(中国星坤)",
+    "brand_id": "11722",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 593,
+    "total_coupon_num": 4000
+  },
+  "17409": {
+    "coupon_id": 67586,
+    "coupon_name": "15元新锐品牌商品券",
+    "brand_name": "XNRUSEMI(新锐)",
+    "brand_id": "17409",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 469,
+    "total_coupon_num": 4000
+  },
+  "15535": {
+    "coupon_id": 67588,
+    "coupon_name": "15元讯答品牌商品券",
+    "brand_name": "XUNDA(讯答)",
+    "brand_id": "15535",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 421,
+    "total_coupon_num": 4000
+  },
+  "15593": {
+    "coupon_id": 67590,
+    "coupon_name": "15元辛译品牌商品券",
+    "brand_name": "XYECONN(辛译)",
+    "brand_id": "15593",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 449,
+    "total_coupon_num": 4000
+  },
+  "1181": {
+    "coupon_id": 67592,
+    "coupon_name": "15元雅晶鑫品牌商品券",
+    "brand_name": "YJX(雅晶鑫)",
+    "brand_id": "1181",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 428,
+    "total_coupon_num": 4000
+  },
+  "12165": {
+    "coupon_id": 67596,
+    "coupon_name": "15元元迪品牌商品券",
+    "brand_name": "Yuandi(元迪)",
+    "brand_id": "12165",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 425,
+    "total_coupon_num": 4000
+  },
+  "26864": {
+    "coupon_id": 67598,
+    "coupon_name": "15元宇文发品牌商品券",
+    "brand_name": "YWF(宇文发)",
+    "brand_id": "26864",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 388,
+    "total_coupon_num": 4000
+  },
+  "12475": {
+    "coupon_id": 67602,
+    "coupon_name": "15元增益品牌商品券",
+    "brand_name": "ZE(增益)",
+    "brand_id": "12475",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 455,
+    "total_coupon_num": 4000
+  },
+  "13493": {
+    "coupon_id": 67604,
+    "coupon_name": "15元正芯品牌商品券",
+    "brand_name": "Zhengxin(正芯)",
+    "brand_id": "13493",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 447,
+    "total_coupon_num": 4000
+  },
+  "947": {
+    "coupon_id": 67609,
+    "coupon_name": "15元韩国韩荣品牌商品券",
+    "brand_name": "韩国韩荣",
+    "brand_id": "947",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 501,
+    "total_coupon_num": 4000
+  },
+  "11735": {
+    "coupon_id": 67610,
+    "coupon_name": "15元精拓金品牌商品券",
+    "brand_name": "精拓金",
+    "brand_id": "11735",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 555,
+    "total_coupon_num": 4000
+  },
+  "12454": {
+    "coupon_id": 67613,
+    "coupon_name": "15元众驰电子品牌商品券",
+    "brand_name": "众驰电子",
+    "brand_id": "12454",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 495,
+    "total_coupon_num": 4000
+  },
+  "18552": {
+    "coupon_id": 67614,
+    "coupon_name": "15元宝特品牌商品券",
+    "brand_name": "BAOTER(宝特)",
+    "brand_id": "18552",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 513,
+    "total_coupon_num": 4000
+  },
+  "12737": {
+    "coupon_id": 67615,
+    "coupon_name": "15元博众电气品牌商品券",
+    "brand_name": "BZCN(博众电气)",
+    "brand_id": "12737",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 510,
+    "total_coupon_num": 4000
+  },
+  "12689": {
+    "coupon_id": 67618,
+    "coupon_name": "<品牌新人>15元创基品牌商品券",
+    "brand_name": "CBI(创基)",
+    "brand_id": "12689",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 284,
+    "total_coupon_num": 4000
+  },
+  "12162": {
+    "coupon_id": 67620,
+    "coupon_name": "15元康森斯克品牌商品券",
+    "brand_name": "Consensic(康森斯克)",
+    "brand_id": "12162",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 457,
+    "total_coupon_num": 4000
+  },
+  "27484": {
+    "coupon_id": 67621,
+    "coupon_name": "15元元精技术品牌商品券",
+    "brand_name": "CPT(元精技术)",
+    "brand_id": "27484",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 447,
+    "total_coupon_num": 4000
+  },
+  "27439": {
+    "coupon_id": 67622,
+    "coupon_name": "15元科优达品牌商品券",
+    "brand_name": "DGKYD(科优达)",
+    "brand_id": "27439",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 446,
+    "total_coupon_num": 4000
+  },
+  "15598": {
+    "coupon_id": 67623,
+    "coupon_name": "15元钿威科技品牌商品券",
+    "brand_name": "DIANWEI(钿威科技)",
+    "brand_id": "15598",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 430,
+    "total_coupon_num": 4000
+  },
+  "15481": {
+    "coupon_id": 67624,
+    "coupon_name": "<品牌新人>15元华龙品牌商品券",
+    "brand_name": "Dragonstate(华龙)",
+    "brand_id": "15481",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 254,
+    "total_coupon_num": 4000
+  },
+  "11933": {
+    "coupon_id": 67625,
+    "coupon_name": "15元骏晔科技品牌商品券",
+    "brand_name": "DreamLNK(骏晔科技)",
+    "brand_id": "11933",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 475,
+    "total_coupon_num": 3000
+  },
+  "857": {
+    "coupon_id": 67627,
+    "coupon_name": "<商城新人>15元屹晶微品牌商品券",
+    "brand_name": "EG(屹晶微)",
+    "brand_id": "857",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 22,
+    "total_coupon_num": 4000
+  },
+  "15732": {
+    "coupon_id": 67628,
+    "coupon_name": "15元四方杰芯品牌商品券",
+    "brand_name": "Full-Way(四方杰芯)",
+    "brand_id": "15732",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 462,
+    "total_coupon_num": 4000
+  },
+  "11866": {
+    "coupon_id": 67629,
+    "coupon_name": "15元汇智品牌商品券",
+    "brand_name": "GDHUIZHI(汇智)",
+    "brand_id": "11866",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 444,
+    "total_coupon_num": 4000
+  },
+  "13175": {
+    "coupon_id": 67632,
+    "coupon_name": "15元深圳汉芯品牌商品券",
+    "brand_name": "HGC(深圳汉芯)",
+    "brand_id": "13175",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 535,
+    "total_coupon_num": 4000
+  },
+  "18884": {
+    "coupon_id": 67633,
+    "coupon_name": "15元辉焕品牌商品券",
+    "brand_name": "HH(辉焕)",
+    "brand_id": "18884",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 434,
+    "total_coupon_num": 4000
+  },
+  "11741": {
+    "coupon_id": 67634,
+    "coupon_name": "<品牌新人>15元智芯品牌商品券",
+    "brand_name": "Hichips(智芯)",
+    "brand_id": "11741",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 278,
+    "total_coupon_num": 4000
+  },
+  "12450": {
+    "coupon_id": 67636,
+    "coupon_name": "<品牌新人>15元宏业品牌商品券",
+    "brand_name": "HYHONGYEX(宏业)",
+    "brand_id": "12450",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 281,
+    "total_coupon_num": 1000
+  },
+  "11772": {
+    "coupon_id": 67637,
+    "coupon_name": "<品牌新人>15元英锐芯品牌商品券",
+    "brand_name": "IDCHIP(英锐芯)",
+    "brand_id": "11772",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 292,
+    "total_coupon_num": 4000
+  },
+  "15617": {
+    "coupon_id": 67638,
+    "coupon_name": "15元键富品牌商品券",
+    "brand_name": "jianfu(键富)",
+    "brand_id": "15617",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 436,
+    "total_coupon_num": 4000
+  },
+  "11914": {
+    "coupon_id": 67640,
+    "coupon_name": "<品牌新人>15元科信品牌商品券",
+    "brand_name": "KEXIN(科信)",
+    "brand_id": "11914",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 268,
+    "total_coupon_num": 4000
+  },
+  "23848": {
+    "coupon_id": 67641,
+    "coupon_name": "15元联晟欣品牌商品券",
+    "brand_name": "LCKELEC(联晟欣)",
+    "brand_id": "23848",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 449,
+    "total_coupon_num": 4000
+  },
+  "12535": {
+    "coupon_id": 67642,
+    "coupon_name": "<品牌新人>15元立得品牌商品券",
+    "brand_name": "LEADER(立得)",
+    "brand_id": "12535",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 273,
+    "total_coupon_num": 4000
+  },
+  "15786": {
+    "coupon_id": 67643,
+    "coupon_name": "15元乐瓦微电子品牌商品券",
+    "brand_name": "Lewa Micro(乐瓦微电子)",
+    "brand_id": "15786",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 489,
+    "total_coupon_num": 4000
+  },
+  "15265": {
+    "coupon_id": 67644,
+    "coupon_name": "15元莱特品牌商品券",
+    "brand_name": "LIGHT(莱特)",
+    "brand_id": "15265",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 442,
+    "total_coupon_num": 4000
+  },
+  "15187": {
+    "coupon_id": 67645,
+    "coupon_name": "15元迈旭品牌商品券",
+    "brand_name": "MAX(迈旭)",
+    "brand_id": "15187",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 501,
+    "total_coupon_num": 4000
   },
   "17310": {
     "coupon_id": 67385,
@@ -2776,7 +2776,7 @@
     "brand_id": "17310",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 155,
+    "receive_customer_num": 244,
     "total_coupon_num": 1000
   },
   "12388": {
@@ -2786,7 +2786,7 @@
     "brand_id": "12388",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 102,
+    "receive_customer_num": 163,
     "total_coupon_num": 1000
   },
   "11962": {
@@ -2796,7 +2796,7 @@
     "brand_id": "11962",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 119,
+    "receive_customer_num": 190,
     "total_coupon_num": 1000
   },
   "12474": {
@@ -2806,7 +2806,7 @@
     "brand_id": "12474",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 50,
+    "receive_customer_num": 112,
     "total_coupon_num": 500
   },
   "15458": {
@@ -2816,7 +2816,7 @@
     "brand_id": "15458",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 50,
+    "receive_customer_num": 113,
     "total_coupon_num": 500
   },
   "27404": {
@@ -2826,7 +2826,7 @@
     "brand_id": "27404",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 152,
+    "receive_customer_num": 230,
     "total_coupon_num": 2000
   },
   "27382": {
@@ -2836,7 +2836,7 @@
     "brand_id": "27382",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 152,
+    "receive_customer_num": 228,
     "total_coupon_num": 2000
   },
   "15964": {
@@ -2846,7 +2846,7 @@
     "brand_id": "15964",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 172,
+    "receive_customer_num": 273,
     "total_coupon_num": 2000
   },
   "18649": {
@@ -2856,7 +2856,7 @@
     "brand_id": "18649",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 189,
+    "receive_customer_num": 307,
     "total_coupon_num": 2000
   },
   "18367": {
@@ -2866,7 +2866,7 @@
     "brand_id": "18367",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 166,
+    "receive_customer_num": 259,
     "total_coupon_num": 2000
   },
   "15210": {
@@ -2876,7 +2876,7 @@
     "brand_id": "15210",
     "min_order_amount": 11.0,
     "coupon_amount": 10.0,
-    "receive_customer_num": 110,
+    "receive_customer_num": 173,
     "total_coupon_num": 1000
   },
   "11721": {
@@ -2886,7 +2886,7 @@
     "brand_id": "11721",
     "min_order_amount": 10.0,
     "coupon_amount": 9.0,
-    "receive_customer_num": 64,
+    "receive_customer_num": 110,
     "total_coupon_num": 1000
   },
   "27314": {
@@ -2896,7 +2896,7 @@
     "brand_id": "27314",
     "min_order_amount": 10.0,
     "coupon_amount": 9.0,
-    "receive_customer_num": 111,
+    "receive_customer_num": 178,
     "total_coupon_num": 1000
   },
   "18656": {
@@ -2906,7 +2906,7 @@
     "brand_id": "18656",
     "min_order_amount": 10.0,
     "coupon_amount": 9.0,
-    "receive_customer_num": 118,
+    "receive_customer_num": 190,
     "total_coupon_num": 2000
   },
   "17495": {
@@ -2916,7 +2916,7 @@
     "brand_id": "17495",
     "min_order_amount": 10.0,
     "coupon_amount": 9.0,
-    "receive_customer_num": 124,
+    "receive_customer_num": 196,
     "total_coupon_num": 2000
   }
 }
