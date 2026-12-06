@@ -6,7 +6,7 @@
     "brand_id": "12245,12113,12175,283,15783,12732,15267,13046,11603,23848",
     "min_order_amount": 11.0,
     "coupon_amount": 10.0,
-    "receive_customer_num": 1200,
+    "receive_customer_num": 1400,
     "total_coupon_num": null
   },
   "26882": {
@@ -16,7 +16,7 @@
     "brand_id": "26882",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 1249,
+    "receive_customer_num": 1457,
     "total_coupon_num": 6000
   },
   "18279": {
@@ -26,7 +26,7 @@
     "brand_id": "18279",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 1099,
+    "receive_customer_num": 1409,
     "total_coupon_num": 10000
   },
   "12130": {
@@ -36,7 +36,7 @@
     "brand_id": "12130",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 837,
+    "receive_customer_num": 904,
     "total_coupon_num": 4000
   },
   "12113": {
@@ -46,7 +46,7 @@
     "brand_id": "12113",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 658,
+    "receive_customer_num": 706,
     "total_coupon_num": 4000
   },
   "13046": {
@@ -56,7 +56,7 @@
     "brand_id": "13046",
     "min_order_amount": 11.0,
     "coupon_amount": 10.0,
-    "receive_customer_num": 350,
+    "receive_customer_num": 398,
     "total_coupon_num": 4000
   },
   "11853": {
@@ -66,7 +66,7 @@
     "brand_id": "11853",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 984,
+    "receive_customer_num": 1110,
     "total_coupon_num": 4000
   },
   "12667": {
@@ -76,7 +76,7 @@
     "brand_id": "12667",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 942,
+    "receive_customer_num": 1037,
     "total_coupon_num": 4000
   },
   "12021": {
@@ -86,7 +86,7 @@
     "brand_id": "12021",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 584,
+    "receive_customer_num": 628,
     "total_coupon_num": 4000
   },
   "15376": {
@@ -96,7 +96,7 @@
     "brand_id": "15376",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 745,
+    "receive_customer_num": 819,
     "total_coupon_num": 4000
   },
   "12424": {
@@ -106,7 +106,7 @@
     "brand_id": "12424",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 627,
+    "receive_customer_num": 673,
     "total_coupon_num": 4000
   },
   "164": {
@@ -116,7 +116,7 @@
     "brand_id": "164",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 229,
+    "receive_customer_num": 258,
     "total_coupon_num": 4000
   },
   "287": {
@@ -126,257 +126,7 @@
     "brand_id": "287",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 284,
-    "total_coupon_num": 4000
-  },
-  "11694": {
-    "coupon_id": 67327,
-    "coupon_name": "15元上海矽朋品牌商品券",
-    "brand_name": "Siproin(上海矽朋)",
-    "brand_id": "11694",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 628,
-    "total_coupon_num": 4000
-  },
-  "13181": {
-    "coupon_id": 67328,
-    "coupon_name": "<品牌新人>15元索斯特品牌商品券",
-    "brand_name": "SOSET(索斯特)",
-    "brand_id": "13181",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 346,
-    "total_coupon_num": 4000
-  },
-  "12586": {
-    "coupon_id": 67329,
-    "coupon_name": "15元斯瑞特品牌商品券",
-    "brand_name": "SRT(斯瑞特)",
-    "brand_id": "12586",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 517,
-    "total_coupon_num": 4000
-  },
-  "12547": {
-    "coupon_id": 67330,
-    "coupon_name": "15元德律风根品牌商品券",
-    "brand_name": "TFSS(德律风根)",
-    "brand_id": "12547",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 502,
-    "total_coupon_num": 4000
-  },
-  "11696": {
-    "coupon_id": 67331,
-    "coupon_name": "15元泰晶品牌商品券",
-    "brand_name": "TKD(泰晶)",
-    "brand_id": "11696",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 542,
-    "total_coupon_num": 4000
-  },
-  "11401": {
-    "coupon_id": 67354,
-    "coupon_name": "15元黄宝石品牌商品券",
-    "brand_name": "TOPAZCON(黄宝石)",
-    "brand_id": "11401",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 677,
-    "total_coupon_num": 3000
-  },
-  "11941": {
-    "coupon_id": 67355,
-    "coupon_name": "15元天源品牌商品券",
-    "brand_name": "TPOWER(天源)",
-    "brand_id": "11941",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 545,
-    "total_coupon_num": 4000
-  },
-  "12546": {
-    "coupon_id": 67356,
-    "coupon_name": "15元创捷品牌商品券",
-    "brand_name": "TROQ(创捷)",
-    "brand_id": "12546",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 552,
-    "total_coupon_num": 4000
-  },
-  "18304": {
-    "coupon_id": 67357,
-    "coupon_name": "<品牌新人>15元万盛品牌商品券",
-    "brand_name": "WALSON(万盛)",
-    "brand_id": "18304",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 334,
-    "total_coupon_num": 1000
-  },
-  "1250": {
-    "coupon_id": 67359,
-    "coupon_name": "15元worldsemi品牌商品券",
-    "brand_name": "worldsemi",
-    "brand_id": "1250",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 635,
-    "total_coupon_num": 4000
-  },
-  "18771": {
-    "coupon_id": 67360,
-    "coupon_name": "<品牌新人>15元兴华鑫品牌商品券",
-    "brand_name": "XHXDZ(兴华鑫)",
-    "brand_id": "18771",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 244,
-    "total_coupon_num": 4000
-  },
-  "12211": {
-    "coupon_id": 67361,
-    "coupon_name": "15元信路达品牌商品券",
-    "brand_name": "XINLUDA(信路达)",
-    "brand_id": "12211",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 572,
-    "total_coupon_num": 4000
-  },
-  "16031": {
-    "coupon_id": 67362,
-    "coupon_name": "15元旭茂微品牌商品券",
-    "brand_name": "XUMAO(旭茂微)",
-    "brand_id": "16031",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 552,
-    "total_coupon_num": 4000
-  },
-  "15465": {
-    "coupon_id": 67363,
-    "coupon_name": "15元宇熙精密品牌商品券",
-    "brand_name": "Yxcon(宇熙精密)",
-    "brand_id": "15465",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 542,
-    "total_coupon_num": 4000
-  },
-  "16617": {
-    "coupon_id": 67364,
-    "coupon_name": "15元温达电子品牌商品券",
-    "brand_name": "ZGWD(温达电子)",
-    "brand_id": "16617",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 522,
-    "total_coupon_num": 4000
-  },
-  "16268": {
-    "coupon_id": 67367,
-    "coupon_name": "<品牌新人>15元同晶品牌指定类目商品券",
-    "brand_name": "同晶",
-    "brand_id": "16268",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 314,
-    "total_coupon_num": 4000
-  },
-  "13155": {
-    "coupon_id": 67379,
-    "coupon_name": "<品牌新人>15元千如品牌商品券",
-    "brand_name": "ABC(千如)",
-    "brand_id": "13155",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 323,
-    "total_coupon_num": 4000
-  },
-  "11549": {
-    "coupon_id": 67382,
-    "coupon_name": "15元安邦品牌商品券",
-    "brand_name": "AnBon(安邦)",
-    "brand_id": "11549",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 539,
-    "total_coupon_num": 3000
-  },
-  "15280": {
-    "coupon_id": 67397,
-    "coupon_name": "15元爱普微品牌商品券",
-    "brand_name": "APV(爱普微)",
-    "brand_id": "15280",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 702,
-    "total_coupon_num": 4000
-  },
-  "12175": {
-    "coupon_id": 67423,
-    "coupon_name": "15元蝙蝠无线品牌商品券",
-    "brand_name": "BAT WIRELESS(蝙蝠无线)",
-    "brand_id": "12175",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 633,
-    "total_coupon_num": 4000
-  },
-  "11393": {
-    "coupon_id": 67428,
-    "coupon_name": "<品牌新人>15元伯恩半导体品牌商品券",
-    "brand_name": "BORN(伯恩半导体)",
-    "brand_id": "11393",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 256,
-    "total_coupon_num": 4000
-  },
-  "16108": {
-    "coupon_id": 67431,
-    "coupon_name": "15元宝讯品牌商品券",
-    "brand_name": "BXCONN(宝讯)",
-    "brand_id": "16108",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 613,
-    "total_coupon_num": 4000
-  },
-  "27055": {
-    "coupon_id": 67432,
-    "coupon_name": "15元今凯品牌商品券",
-    "brand_name": "CHK(今凯)",
-    "brand_id": "27055",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 495,
-    "total_coupon_num": 4000
-  },
-  "1262": {
-    "coupon_id": 67434,
-    "coupon_name": "<品牌新人>15元灿科盟品牌商品券",
-    "brand_name": "Ckmtw(灿科盟)",
-    "brand_id": "1262",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 256,
-    "total_coupon_num": 4000
-  },
-  "15742": {
-    "coupon_id": 67436,
-    "coupon_name": "15元中戈泰斗品牌商品券",
-    "brand_name": "cntitle(中戈泰斗)",
-    "brand_id": "15742",
-    "min_order_amount": 16.0,
-    "coupon_amount": 15.0,
-    "receive_customer_num": 506,
+    "receive_customer_num": 313,
     "total_coupon_num": 4000
   },
   "1186": {
@@ -386,7 +136,7 @@
     "brand_id": "1186",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 495,
+    "receive_customer_num": 571,
     "total_coupon_num": 4000
   },
   "13141": {
@@ -396,7 +146,7 @@
     "brand_id": "13141",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 502,
+    "receive_customer_num": 564,
     "total_coupon_num": 4000
   },
   "13026": {
@@ -406,7 +156,7 @@
     "brand_id": "13026",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 296,
+    "receive_customer_num": 345,
     "total_coupon_num": 4000
   },
   "15765": {
@@ -416,7 +166,7 @@
     "brand_id": "15765",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 535,
+    "receive_customer_num": 598,
     "total_coupon_num": 4000
   },
   "16607": {
@@ -426,7 +176,7 @@
     "brand_id": "16607",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 646,
+    "receive_customer_num": 729,
     "total_coupon_num": 2000
   },
   "14038": {
@@ -436,7 +186,7 @@
     "brand_id": "14038",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 684,
+    "receive_customer_num": 774,
     "total_coupon_num": 4000
   },
   "27274": {
@@ -446,7 +196,7 @@
     "brand_id": "27274",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 496,
+    "receive_customer_num": 553,
     "total_coupon_num": 4000
   },
   "1207": {
@@ -456,7 +206,7 @@
     "brand_id": "1207",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 290,
+    "receive_customer_num": 337,
     "total_coupon_num": 4000
   },
   "15954": {
@@ -466,7 +216,7 @@
     "brand_id": "15954",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 604,
+    "receive_customer_num": 673,
     "total_coupon_num": 2000
   },
   "13045": {
@@ -476,7 +226,7 @@
     "brand_id": "13045",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 697,
+    "receive_customer_num": 785,
     "total_coupon_num": 4000
   },
   "12406": {
@@ -486,7 +236,7 @@
     "brand_id": "12406",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 629,
+    "receive_customer_num": 697,
     "total_coupon_num": 4000
   },
   "18721": {
@@ -496,7 +246,7 @@
     "brand_id": "18721",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 608,
+    "receive_customer_num": 674,
     "total_coupon_num": 4000
   },
   "12245": {
@@ -506,7 +256,7 @@
     "brand_id": "12245",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 823,
+    "receive_customer_num": 934,
     "total_coupon_num": 4000
   },
   "18661": {
@@ -516,7 +266,7 @@
     "brand_id": "18661",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 515,
+    "receive_customer_num": 566,
     "total_coupon_num": 4000
   },
   "24427": {
@@ -526,7 +276,7 @@
     "brand_id": "24427",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 518,
+    "receive_customer_num": 567,
     "total_coupon_num": 4000
   },
   "12025": {
@@ -536,7 +286,7 @@
     "brand_id": "12025",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 636,
+    "receive_customer_num": 697,
     "total_coupon_num": 4000
   },
   "27487": {
@@ -546,7 +296,7 @@
     "brand_id": "27487",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 509,
+    "receive_customer_num": 554,
     "total_coupon_num": 4000
   },
   "12732": {
@@ -556,7 +306,7 @@
     "brand_id": "12732",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 819,
+    "receive_customer_num": 913,
     "total_coupon_num": 4000
   },
   "13047": {
@@ -566,7 +316,7 @@
     "brand_id": "13047",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 552,
+    "receive_customer_num": 596,
     "total_coupon_num": 4000
   },
   "12343": {
@@ -576,7 +326,7 @@
     "brand_id": "12343",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 515,
+    "receive_customer_num": 570,
     "total_coupon_num": 4000
   },
   "15271": {
@@ -586,7 +336,7 @@
     "brand_id": "15271",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 534,
+    "receive_customer_num": 585,
     "total_coupon_num": 4000
   },
   "832": {
@@ -596,7 +346,7 @@
     "brand_id": "832",
     "min_order_amount": 51.0,
     "coupon_amount": 50.0,
-    "receive_customer_num": 346,
+    "receive_customer_num": 386,
     "total_coupon_num": 1000
   },
   "17129": {
@@ -606,7 +356,7 @@
     "brand_id": "17129",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 532,
+    "receive_customer_num": 575,
     "total_coupon_num": 4000
   },
   "11834": {
@@ -616,7 +366,7 @@
     "brand_id": "11834",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 499,
+    "receive_customer_num": 543,
     "total_coupon_num": 2000
   },
   "13168": {
@@ -626,7 +376,7 @@
     "brand_id": "13168",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 614,
+    "receive_customer_num": 665,
     "total_coupon_num": 4000
   },
   "15355": {
@@ -636,7 +386,7 @@
     "brand_id": "15355",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 521,
+    "receive_customer_num": 568,
     "total_coupon_num": 4000
   },
   "15462": {
@@ -646,7 +396,7 @@
     "brand_id": "15462",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 505,
+    "receive_customer_num": 567,
     "total_coupon_num": 4000
   },
   "16697": {
@@ -656,7 +406,7 @@
     "brand_id": "16697",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 362,
+    "receive_customer_num": 403,
     "total_coupon_num": 4000
   },
   "11947": {
@@ -666,7 +416,7 @@
     "brand_id": "11947",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 273,
+    "receive_customer_num": 309,
     "total_coupon_num": 4000
   },
   "18565": {
@@ -676,7 +426,7 @@
     "brand_id": "18565",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 501,
+    "receive_customer_num": 541,
     "total_coupon_num": 4000
   },
   "15459": {
@@ -686,7 +436,7 @@
     "brand_id": "15459",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 542,
+    "receive_customer_num": 588,
     "total_coupon_num": 4000
   },
   "349": {
@@ -696,7 +446,7 @@
     "brand_id": "349",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 645,
+    "receive_customer_num": 699,
     "total_coupon_num": 4000
   },
   "17201": {
@@ -706,7 +456,7 @@
     "brand_id": "17201",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 499,
+    "receive_customer_num": 539,
     "total_coupon_num": 4000
   },
   "11647": {
@@ -716,7 +466,7 @@
     "brand_id": "11647",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 243,
+    "receive_customer_num": 272,
     "total_coupon_num": 1000
   },
   "12108": {
@@ -726,7 +476,7 @@
     "brand_id": "12108",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 247,
+    "receive_customer_num": 279,
     "total_coupon_num": 4000
   },
   "15592": {
@@ -736,7 +486,7 @@
     "brand_id": "15592",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 558,
+    "receive_customer_num": 611,
     "total_coupon_num": 4000
   },
   "12531": {
@@ -746,7 +496,7 @@
     "brand_id": "12531",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 510,
+    "receive_customer_num": 546,
     "total_coupon_num": 2000
   },
   "15302": {
@@ -756,7 +506,7 @@
     "brand_id": "15302",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 329,
+    "receive_customer_num": 365,
     "total_coupon_num": 4000
   },
   "15466": {
@@ -766,7 +516,7 @@
     "brand_id": "15466",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 275,
+    "receive_customer_num": 303,
     "total_coupon_num": 4000
   },
   "25051": {
@@ -776,7 +526,7 @@
     "brand_id": "25051",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 567,
+    "receive_customer_num": 614,
     "total_coupon_num": 4000
   },
   "11965": {
@@ -786,7 +536,7 @@
     "brand_id": "11965",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 528,
+    "receive_customer_num": 574,
     "total_coupon_num": 4000
   },
   "13052": {
@@ -796,7 +546,7 @@
     "brand_id": "13052",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 633,
+    "receive_customer_num": 687,
     "total_coupon_num": 4000
   },
   "15548": {
@@ -806,7 +556,7 @@
     "brand_id": "15548",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 559,
+    "receive_customer_num": 606,
     "total_coupon_num": 4000
   },
   "27130": {
@@ -816,7 +566,7 @@
     "brand_id": "27130",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 490,
+    "receive_customer_num": 528,
     "total_coupon_num": 4000
   },
   "12072": {
@@ -826,7 +576,7 @@
     "brand_id": "12072",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 609,
+    "receive_customer_num": 667,
     "total_coupon_num": 4000
   },
   "13712": {
@@ -836,7 +586,7 @@
     "brand_id": "13712",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 275,
+    "receive_customer_num": 312,
     "total_coupon_num": 4000
   },
   "1117": {
@@ -846,7 +596,7 @@
     "brand_id": "1117",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 601,
+    "receive_customer_num": 658,
     "total_coupon_num": 4000
   },
   "12685": {
@@ -856,7 +606,7 @@
     "brand_id": "12685",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 534,
+    "receive_customer_num": 575,
     "total_coupon_num": 4000
   },
   "12518": {
@@ -866,7 +616,7 @@
     "brand_id": "12518",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 512,
+    "receive_customer_num": 560,
     "total_coupon_num": 4000
   },
   "12247": {
@@ -876,7 +626,7 @@
     "brand_id": "12247",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 534,
+    "receive_customer_num": 575,
     "total_coupon_num": 4000
   },
   "16094": {
@@ -886,7 +636,7 @@
     "brand_id": "16094",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 205,
+    "receive_customer_num": 234,
     "total_coupon_num": 4000
   },
   "16038": {
@@ -896,7 +646,7 @@
     "brand_id": "16038",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 564,
+    "receive_customer_num": 616,
     "total_coupon_num": 4000
   },
   "12761": {
@@ -906,7 +656,7 @@
     "brand_id": "12761",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 490,
+    "receive_customer_num": 533,
     "total_coupon_num": 4000
   },
   "15171": {
@@ -916,7 +666,7 @@
     "brand_id": "15171",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 508,
+    "receive_customer_num": 547,
     "total_coupon_num": 4000
   },
   "15349": {
@@ -926,7 +676,7 @@
     "brand_id": "15349",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 517,
+    "receive_customer_num": 557,
     "total_coupon_num": 4000
   },
   "15584": {
@@ -936,7 +686,7 @@
     "brand_id": "15584",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 726,
+    "receive_customer_num": 801,
     "total_coupon_num": 4000
   },
   "11758": {
@@ -946,7 +696,7 @@
     "brand_id": "11758",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 555,
+    "receive_customer_num": 600,
     "total_coupon_num": 4000
   },
   "11722": {
@@ -956,7 +706,7 @@
     "brand_id": "11722",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 873,
+    "receive_customer_num": 962,
     "total_coupon_num": 4000
   },
   "17409": {
@@ -966,7 +716,7 @@
     "brand_id": "17409",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 635,
+    "receive_customer_num": 699,
     "total_coupon_num": 4000
   },
   "15535": {
@@ -976,7 +726,7 @@
     "brand_id": "15535",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 552,
+    "receive_customer_num": 595,
     "total_coupon_num": 4000
   },
   "15593": {
@@ -986,7 +736,7 @@
     "brand_id": "15593",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 601,
+    "receive_customer_num": 648,
     "total_coupon_num": 4000
   },
   "1181": {
@@ -996,7 +746,7 @@
     "brand_id": "1181",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 580,
+    "receive_customer_num": 629,
     "total_coupon_num": 4000
   },
   "12165": {
@@ -1006,7 +756,7 @@
     "brand_id": "12165",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 559,
+    "receive_customer_num": 603,
     "total_coupon_num": 4000
   },
   "26864": {
@@ -1016,7 +766,7 @@
     "brand_id": "26864",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 500,
+    "receive_customer_num": 535,
     "total_coupon_num": 4000
   },
   "12475": {
@@ -1026,7 +776,7 @@
     "brand_id": "12475",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 612,
+    "receive_customer_num": 668,
     "total_coupon_num": 4000
   },
   "13493": {
@@ -1036,7 +786,7 @@
     "brand_id": "13493",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 589,
+    "receive_customer_num": 647,
     "total_coupon_num": 4000
   },
   "947": {
@@ -1046,7 +796,7 @@
     "brand_id": "947",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 686,
+    "receive_customer_num": 739,
     "total_coupon_num": 4000
   },
   "11735": {
@@ -1056,7 +806,7 @@
     "brand_id": "11735",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 678,
+    "receive_customer_num": 723,
     "total_coupon_num": 4000
   },
   "12454": {
@@ -1066,7 +816,7 @@
     "brand_id": "12454",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 598,
+    "receive_customer_num": 633,
     "total_coupon_num": 4000
   },
   "18552": {
@@ -1076,7 +826,7 @@
     "brand_id": "18552",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 618,
+    "receive_customer_num": 654,
     "total_coupon_num": 4000
   },
   "12737": {
@@ -1086,7 +836,7 @@
     "brand_id": "12737",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 614,
+    "receive_customer_num": 650,
     "total_coupon_num": 4000
   },
   "12689": {
@@ -1096,7 +846,7 @@
     "brand_id": "12689",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 345,
+    "receive_customer_num": 377,
     "total_coupon_num": 4000
   },
   "12162": {
@@ -1106,7 +856,7 @@
     "brand_id": "12162",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 560,
+    "receive_customer_num": 594,
     "total_coupon_num": 4000
   },
   "27484": {
@@ -1116,7 +866,7 @@
     "brand_id": "27484",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 549,
+    "receive_customer_num": 585,
     "total_coupon_num": 4000
   },
   "27439": {
@@ -1126,7 +876,7 @@
     "brand_id": "27439",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 544,
+    "receive_customer_num": 577,
     "total_coupon_num": 4000
   },
   "15598": {
@@ -1136,7 +886,7 @@
     "brand_id": "15598",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 531,
+    "receive_customer_num": 564,
     "total_coupon_num": 4000
   },
   "15481": {
@@ -1146,7 +896,7 @@
     "brand_id": "15481",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 325,
+    "receive_customer_num": 347,
     "total_coupon_num": 4000
   },
   "11933": {
@@ -1156,7 +906,7 @@
     "brand_id": "11933",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 593,
+    "receive_customer_num": 630,
     "total_coupon_num": 3000
   },
   "857": {
@@ -1166,7 +916,7 @@
     "brand_id": "857",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 33,
+    "receive_customer_num": 45,
     "total_coupon_num": 4000
   },
   "15732": {
@@ -1176,7 +926,7 @@
     "brand_id": "15732",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 566,
+    "receive_customer_num": 602,
     "total_coupon_num": 4000
   },
   "11866": {
@@ -1186,7 +936,7 @@
     "brand_id": "11866",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 540,
+    "receive_customer_num": 572,
     "total_coupon_num": 4000
   },
   "13175": {
@@ -1196,7 +946,7 @@
     "brand_id": "13175",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 660,
+    "receive_customer_num": 707,
     "total_coupon_num": 4000
   },
   "18884": {
@@ -1206,7 +956,7 @@
     "brand_id": "18884",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 530,
+    "receive_customer_num": 562,
     "total_coupon_num": 4000
   },
   "11741": {
@@ -1216,7 +966,7 @@
     "brand_id": "11741",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 355,
+    "receive_customer_num": 380,
     "total_coupon_num": 4000
   },
   "12450": {
@@ -1226,7 +976,7 @@
     "brand_id": "12450",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 358,
+    "receive_customer_num": 387,
     "total_coupon_num": 1000
   },
   "11772": {
@@ -1236,7 +986,7 @@
     "brand_id": "11772",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 349,
+    "receive_customer_num": 383,
     "total_coupon_num": 4000
   },
   "15617": {
@@ -1246,7 +996,7 @@
     "brand_id": "15617",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 533,
+    "receive_customer_num": 564,
     "total_coupon_num": 4000
   },
   "11914": {
@@ -1256,7 +1006,7 @@
     "brand_id": "11914",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 337,
+    "receive_customer_num": 365,
     "total_coupon_num": 4000
   },
   "23848": {
@@ -1266,7 +1016,7 @@
     "brand_id": "23848",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 561,
+    "receive_customer_num": 599,
     "total_coupon_num": 4000
   },
   "12535": {
@@ -1276,7 +1026,7 @@
     "brand_id": "12535",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 349,
+    "receive_customer_num": 379,
     "total_coupon_num": 4000
   },
   "15786": {
@@ -1286,7 +1036,7 @@
     "brand_id": "15786",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 594,
+    "receive_customer_num": 635,
     "total_coupon_num": 4000
   },
   "15265": {
@@ -1296,7 +1046,7 @@
     "brand_id": "15265",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 540,
+    "receive_customer_num": 572,
     "total_coupon_num": 4000
   },
   "15187": {
@@ -1306,7 +1056,7 @@
     "brand_id": "15187",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 648,
+    "receive_customer_num": 689,
     "total_coupon_num": 4000
   },
   "12731": {
@@ -1316,7 +1066,7 @@
     "brand_id": "12731",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 685,
+    "receive_customer_num": 727,
     "total_coupon_num": 4000
   },
   "14032": {
@@ -1326,7 +1076,7 @@
     "brand_id": "14032",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 629,
+    "receive_customer_num": 666,
     "total_coupon_num": 4000
   },
   "11883": {
@@ -1336,7 +1086,7 @@
     "brand_id": "11883",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 402,
+    "receive_customer_num": 428,
     "total_coupon_num": 4000
   },
   "16226": {
@@ -1346,7 +1096,7 @@
     "brand_id": "16226",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 717,
+    "receive_customer_num": 764,
     "total_coupon_num": 4000
   },
   "18751": {
@@ -1356,7 +1106,7 @@
     "brand_id": "18751",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 589,
+    "receive_customer_num": 622,
     "total_coupon_num": 4000
   },
   "12028": {
@@ -1366,7 +1116,7 @@
     "brand_id": "12028",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 434,
+    "receive_customer_num": 466,
     "total_coupon_num": 4000
   },
   "12404": {
@@ -1376,7 +1126,7 @@
     "brand_id": "12404",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 333,
+    "receive_customer_num": 362,
     "total_coupon_num": 1000
   },
   "11999": {
@@ -1386,7 +1136,7 @@
     "brand_id": "11999",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 605,
+    "receive_customer_num": 647,
     "total_coupon_num": 4000
   },
   "12356": {
@@ -1396,7 +1146,7 @@
     "brand_id": "12356",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 620,
+    "receive_customer_num": 660,
     "total_coupon_num": 4000
   },
   "13320": {
@@ -1406,7 +1156,7 @@
     "brand_id": "13320",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 587,
+    "receive_customer_num": 621,
     "total_coupon_num": 4000
   },
   "15966": {
@@ -1416,7 +1166,7 @@
     "brand_id": "15966",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 571,
+    "receive_customer_num": 603,
     "total_coupon_num": 4000
   },
   "12507": {
@@ -1426,7 +1176,7 @@
     "brand_id": "12507",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 585,
+    "receive_customer_num": 618,
     "total_coupon_num": 4000
   },
   "12581": {
@@ -1436,7 +1186,7 @@
     "brand_id": "12581",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 366,
+    "receive_customer_num": 396,
     "total_coupon_num": 4000
   },
   "27248": {
@@ -1446,7 +1196,7 @@
     "brand_id": "27248",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 548,
+    "receive_customer_num": 580,
     "total_coupon_num": 4000
   },
   "13426": {
@@ -1456,7 +1206,7 @@
     "brand_id": "13426",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 578,
+    "receive_customer_num": 613,
     "total_coupon_num": 4000
   },
   "15375": {
@@ -1466,7 +1216,7 @@
     "brand_id": "15375",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 543,
+    "receive_customer_num": 573,
     "total_coupon_num": 4000
   },
   "11964": {
@@ -1476,7 +1226,7 @@
     "brand_id": "11964",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 727,
+    "receive_customer_num": 781,
     "total_coupon_num": 4000
   },
   "15555": {
@@ -1486,7 +1236,7 @@
     "brand_id": "15555",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 608,
+    "receive_customer_num": 651,
     "total_coupon_num": 4000
   },
   "11439": {
@@ -1496,7 +1246,7 @@
     "brand_id": "11439",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 873,
+    "receive_customer_num": 964,
     "total_coupon_num": 4000
   },
   "16624": {
@@ -1506,7 +1256,7 @@
     "brand_id": "16624",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 685,
+    "receive_customer_num": 734,
     "total_coupon_num": 4000
   },
   "13024": {
@@ -1516,7 +1266,7 @@
     "brand_id": "13024",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 266,
+    "receive_customer_num": 295,
     "total_coupon_num": 4000
   },
   "18832": {
@@ -1526,7 +1276,7 @@
     "brand_id": "18832",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 583,
+    "receive_customer_num": 621,
     "total_coupon_num": 4000
   },
   "27394": {
@@ -1536,7 +1286,7 @@
     "brand_id": "27394",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 530,
+    "receive_customer_num": 563,
     "total_coupon_num": 4000
   },
   "11630": {
@@ -1546,7 +1296,7 @@
     "brand_id": "11630",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 579,
+    "receive_customer_num": 613,
     "total_coupon_num": 4000
   },
   "12464": {
@@ -1556,7 +1306,7 @@
     "brand_id": "12464",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 512,
+    "receive_customer_num": 547,
     "total_coupon_num": 4000
   },
   "11440": {
@@ -1566,7 +1316,7 @@
     "brand_id": "11440",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 677,
+    "receive_customer_num": 723,
     "total_coupon_num": 3000
   },
   "12164": {
@@ -1576,7 +1326,7 @@
     "brand_id": "12164",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 571,
+    "receive_customer_num": 607,
     "total_coupon_num": 4000
   },
   "13025": {
@@ -1586,7 +1336,7 @@
     "brand_id": "13025",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 277,
+    "receive_customer_num": 300,
     "total_coupon_num": 4000
   },
   "15272": {
@@ -1596,7 +1346,7 @@
     "brand_id": "15272",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 529,
+    "receive_customer_num": 560,
     "total_coupon_num": 4000
   },
   "11739": {
@@ -1606,7 +1356,7 @@
     "brand_id": "11739",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 360,
+    "receive_customer_num": 389,
     "total_coupon_num": 4000
   },
   "11870": {
@@ -1616,7 +1366,7 @@
     "brand_id": "11870",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 585,
+    "receive_customer_num": 624,
     "total_coupon_num": 4000
   },
   "13369": {
@@ -1626,7 +1376,7 @@
     "brand_id": "13369",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 541,
+    "receive_customer_num": 579,
     "total_coupon_num": 4000
   },
   "11876": {
@@ -1636,7 +1386,7 @@
     "brand_id": "11876",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 309,
+    "receive_customer_num": 337,
     "total_coupon_num": 1000
   },
   "24911": {
@@ -1646,7 +1396,7 @@
     "brand_id": "24911",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 371,
+    "receive_customer_num": 450,
     "total_coupon_num": 4000
   },
   "11934": {
@@ -1656,7 +1406,7 @@
     "brand_id": "11934",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 251,
+    "receive_customer_num": 331,
     "total_coupon_num": 4000
   },
   "15277": {
@@ -1666,7 +1416,7 @@
     "brand_id": "15277",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 374,
+    "receive_customer_num": 499,
     "total_coupon_num": null
   },
   "12047": {
@@ -1676,7 +1426,7 @@
     "brand_id": "12047",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 259,
+    "receive_customer_num": 344,
     "total_coupon_num": 4000
   },
   "11566": {
@@ -1686,7 +1436,7 @@
     "brand_id": "11566",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 236,
+    "receive_customer_num": 312,
     "total_coupon_num": null
   },
   "26727": {
@@ -1696,7 +1446,7 @@
     "brand_id": "26727",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 237,
+    "receive_customer_num": 316,
     "total_coupon_num": 4000
   },
   "16222": {
@@ -1706,7 +1456,7 @@
     "brand_id": "16222",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 241,
+    "receive_customer_num": 320,
     "total_coupon_num": 1000
   },
   "16599": {
@@ -1716,7 +1466,7 @@
     "brand_id": "16599",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 238,
+    "receive_customer_num": 317,
     "total_coupon_num": null
   },
   "16251": {
@@ -1726,7 +1476,7 @@
     "brand_id": "16251",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 243,
+    "receive_customer_num": 349,
     "total_coupon_num": 2000
   },
   "12197": {
@@ -1736,7 +1486,7 @@
     "brand_id": "12197",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 268,
+    "receive_customer_num": 355,
     "total_coupon_num": 4000
   },
   "14048": {
@@ -1746,7 +1496,7 @@
     "brand_id": "14048",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 307,
+    "receive_customer_num": 407,
     "total_coupon_num": 4000
   },
   "12705": {
@@ -1756,7 +1506,7 @@
     "brand_id": "12705",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 263,
+    "receive_customer_num": 363,
     "total_coupon_num": null
   },
   "12425": {
@@ -1766,7 +1516,7 @@
     "brand_id": "12425",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 222,
+    "receive_customer_num": 299,
     "total_coupon_num": null
   },
   "25253": {
@@ -1776,7 +1526,7 @@
     "brand_id": "25253",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 230,
+    "receive_customer_num": 309,
     "total_coupon_num": null
   },
   "935": {
@@ -1786,7 +1536,7 @@
     "brand_id": "935",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 259,
+    "receive_customer_num": 343,
     "total_coupon_num": 4000
   },
   "13452": {
@@ -1796,7 +1546,7 @@
     "brand_id": "13452",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 301,
+    "receive_customer_num": 461,
     "total_coupon_num": null
   },
   "15941": {
@@ -1806,7 +1556,7 @@
     "brand_id": "15941",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 249,
+    "receive_customer_num": 332,
     "total_coupon_num": 1000
   },
   "27579": {
@@ -1816,7 +1566,7 @@
     "brand_id": "27579",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 234,
+    "receive_customer_num": 308,
     "total_coupon_num": null
   },
   "11930": {
@@ -1826,7 +1576,7 @@
     "brand_id": "11930",
     "min_order_amount": 26.0,
     "coupon_amount": 25.0,
-    "receive_customer_num": 533,
+    "receive_customer_num": 575,
     "total_coupon_num": 4000
   },
   "16003": {
@@ -1836,7 +1586,7 @@
     "brand_id": "16003",
     "min_order_amount": 26.0,
     "coupon_amount": 25.0,
-    "receive_customer_num": 492,
+    "receive_customer_num": 524,
     "total_coupon_num": 4000
   },
   "18603": {
@@ -1846,7 +1596,7 @@
     "brand_id": "18603",
     "min_order_amount": 26.0,
     "coupon_amount": 25.0,
-    "receive_customer_num": 575,
+    "receive_customer_num": 614,
     "total_coupon_num": 4000
   },
   "12460": {
@@ -1856,7 +1606,7 @@
     "brand_id": "12460",
     "min_order_amount": 26.0,
     "coupon_amount": 25.0,
-    "receive_customer_num": 642,
+    "receive_customer_num": 687,
     "total_coupon_num": 4000
   },
   "12635": {
@@ -1866,7 +1616,7 @@
     "brand_id": "12635",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 660,
+    "receive_customer_num": 716,
     "total_coupon_num": 4000
   },
   "13437": {
@@ -1876,7 +1626,7 @@
     "brand_id": "13437",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 931,
+    "receive_customer_num": 1037,
     "total_coupon_num": 4000
   },
   "11898": {
@@ -1886,7 +1636,7 @@
     "brand_id": "11898",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 584,
+    "receive_customer_num": 622,
     "total_coupon_num": 4000
   },
   "16049": {
@@ -1896,7 +1646,7 @@
     "brand_id": "16049",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 284,
+    "receive_customer_num": 312,
     "total_coupon_num": 4000
   },
   "365": {
@@ -1906,7 +1656,7 @@
     "brand_id": "365",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 254,
+    "receive_customer_num": 285,
     "total_coupon_num": 4000
   },
   "11761": {
@@ -1916,7 +1666,7 @@
     "brand_id": "11761",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 374,
+    "receive_customer_num": 423,
     "total_coupon_num": 4000
   },
   "13306": {
@@ -1926,7 +1676,7 @@
     "brand_id": "13306",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 738,
+    "receive_customer_num": 789,
     "total_coupon_num": 4000
   },
   "27131": {
@@ -1936,7 +1686,7 @@
     "brand_id": "27131",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 575,
+    "receive_customer_num": 611,
     "total_coupon_num": 4000
   },
   "11854": {
@@ -1946,7 +1696,7 @@
     "brand_id": "11854",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 630,
+    "receive_customer_num": 677,
     "total_coupon_num": 4000
   },
   "12606": {
@@ -1956,7 +1706,7 @@
     "brand_id": "12606",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 562,
+    "receive_customer_num": 602,
     "total_coupon_num": 4000
   },
   "15453": {
@@ -1966,7 +1716,7 @@
     "brand_id": "15453",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 689,
+    "receive_customer_num": 737,
     "total_coupon_num": 4000
   },
   "24398": {
@@ -1976,7 +1726,7 @@
     "brand_id": "24398",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 591,
+    "receive_customer_num": 630,
     "total_coupon_num": 4000
   },
   "991": {
@@ -1986,7 +1736,7 @@
     "brand_id": "991",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 704,
+    "receive_customer_num": 765,
     "total_coupon_num": 4000
   },
   "11956": {
@@ -1996,7 +1746,7 @@
     "brand_id": "11956",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 549,
+    "receive_customer_num": 585,
     "total_coupon_num": 4000
   },
   "11955": {
@@ -2006,7 +1756,7 @@
     "brand_id": "11955",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 1094,
+    "receive_customer_num": 1209,
     "total_coupon_num": 4000
   },
   "941": {
@@ -2016,7 +1766,7 @@
     "brand_id": "941",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 620,
+    "receive_customer_num": 671,
     "total_coupon_num": 4000
   },
   "18673": {
@@ -2026,7 +1776,7 @@
     "brand_id": "18673",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 587,
+    "receive_customer_num": 632,
     "total_coupon_num": 4000
   },
   "25059": {
@@ -2036,7 +1786,7 @@
     "brand_id": "25059",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 542,
+    "receive_customer_num": 575,
     "total_coupon_num": 4000
   },
   "15353": {
@@ -2046,7 +1796,7 @@
     "brand_id": "15353",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 376,
+    "receive_customer_num": 412,
     "total_coupon_num": 4000
   },
   "12362": {
@@ -2056,7 +1806,7 @@
     "brand_id": "12362",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 563,
+    "receive_customer_num": 600,
     "total_coupon_num": 2000
   },
   "462": {
@@ -2066,7 +1816,7 @@
     "brand_id": "462",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 587,
+    "receive_customer_num": 624,
     "total_coupon_num": 4000
   },
   "13503": {
@@ -2076,7 +1826,7 @@
     "brand_id": "13503",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 550,
+    "receive_customer_num": 590,
     "total_coupon_num": 4000
   },
   "27539": {
@@ -2086,7 +1836,7 @@
     "brand_id": "27539",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 559,
+    "receive_customer_num": 596,
     "total_coupon_num": 4000
   },
   "15352": {
@@ -2096,7 +1846,7 @@
     "brand_id": "15352",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 199,
+    "receive_customer_num": 231,
     "total_coupon_num": 4000
   },
   "419": {
@@ -2106,7 +1856,7 @@
     "brand_id": "419",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 307,
+    "receive_customer_num": 402,
     "total_coupon_num": 4000
   },
   "13495": {
@@ -2116,7 +1866,7 @@
     "brand_id": "13495",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 156,
+    "receive_customer_num": 203,
     "total_coupon_num": null
   },
   "25186": {
@@ -2126,7 +1876,7 @@
     "brand_id": "25186",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 267,
+    "receive_customer_num": 348,
     "total_coupon_num": null
   },
   "17159": {
@@ -2136,7 +1886,7 @@
     "brand_id": "17159",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 265,
+    "receive_customer_num": 351,
     "total_coupon_num": null
   },
   "283": {
@@ -2146,7 +1896,7 @@
     "brand_id": "283",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 327,
+    "receive_customer_num": 362,
     "total_coupon_num": 1000
   },
   "15863": {
@@ -2156,7 +1906,7 @@
     "brand_id": "15863",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 487,
+    "receive_customer_num": 521,
     "total_coupon_num": 4000
   },
   "15783": {
@@ -2166,7 +1916,7 @@
     "brand_id": "15783",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 522,
+    "receive_customer_num": 568,
     "total_coupon_num": 4000
   },
   "17375": {
@@ -2176,7 +1926,7 @@
     "brand_id": "17375",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 479,
+    "receive_customer_num": 513,
     "total_coupon_num": 4000
   },
   "15538": {
@@ -2186,7 +1936,7 @@
     "brand_id": "15538",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 587,
+    "receive_customer_num": 633,
     "total_coupon_num": 4000
   },
   "12353": {
@@ -2196,7 +1946,7 @@
     "brand_id": "12353",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 589,
+    "receive_customer_num": 633,
     "total_coupon_num": 4000
   },
   "12191": {
@@ -2206,7 +1956,7 @@
     "brand_id": "12191",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 16,
+    "receive_customer_num": 24,
     "total_coupon_num": 4000
   },
   "17513": {
@@ -2216,7 +1966,7 @@
     "brand_id": "17513",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 538,
+    "receive_customer_num": 574,
     "total_coupon_num": 4000
   },
   "11425": {
@@ -2226,7 +1976,7 @@
     "brand_id": "11425",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 218,
+    "receive_customer_num": 242,
     "total_coupon_num": 4000
   },
   "11602": {
@@ -2236,7 +1986,7 @@
     "brand_id": "11602",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 615,
+    "receive_customer_num": 665,
     "total_coupon_num": 4000
   },
   "11570": {
@@ -2246,7 +1996,7 @@
     "brand_id": "11570",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 579,
+    "receive_customer_num": 622,
     "total_coupon_num": 4000
   },
   "12428": {
@@ -2256,7 +2006,7 @@
     "brand_id": "12428",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 550,
+    "receive_customer_num": 587,
     "total_coupon_num": 4000
   },
   "12498": {
@@ -2266,7 +2016,7 @@
     "brand_id": "12498",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 521,
+    "receive_customer_num": 564,
     "total_coupon_num": 4000
   },
   "18256": {
@@ -2276,7 +2026,7 @@
     "brand_id": "18256",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 561,
+    "receive_customer_num": 604,
     "total_coupon_num": 4000
   },
   "13455": {
@@ -2286,7 +2036,7 @@
     "brand_id": "13455",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 467,
+    "receive_customer_num": 499,
     "total_coupon_num": 4000
   },
   "11681": {
@@ -2296,7 +2046,7 @@
     "brand_id": "11681",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 475,
+    "receive_customer_num": 511,
     "total_coupon_num": 4000
   },
   "12389": {
@@ -2306,7 +2056,7 @@
     "brand_id": "12389",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 644,
+    "receive_customer_num": 701,
     "total_coupon_num": 4000
   },
   "14053": {
@@ -2316,7 +2066,7 @@
     "brand_id": "14053",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 773,
+    "receive_customer_num": 849,
     "total_coupon_num": 4000
   },
   "27312": {
@@ -2326,7 +2076,7 @@
     "brand_id": "27312",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 461,
+    "receive_customer_num": 494,
     "total_coupon_num": 4000
   },
   "16616": {
@@ -2336,7 +2086,7 @@
     "brand_id": "16616",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 470,
+    "receive_customer_num": 501,
     "total_coupon_num": 4000
   },
   "12706": {
@@ -2346,7 +2096,7 @@
     "brand_id": "12706",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 615,
+    "receive_customer_num": 667,
     "total_coupon_num": 4000
   },
   "15503": {
@@ -2356,7 +2106,7 @@
     "brand_id": "15503",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 239,
+    "receive_customer_num": 269,
     "total_coupon_num": 4000
   },
   "11586": {
@@ -2366,7 +2116,7 @@
     "brand_id": "11586",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 476,
+    "receive_customer_num": 509,
     "total_coupon_num": 1000
   },
   "11954": {
@@ -2376,7 +2126,7 @@
     "brand_id": "11954",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 304,
+    "receive_customer_num": 333,
     "total_coupon_num": 4000
   },
   "12313": {
@@ -2386,7 +2136,7 @@
     "brand_id": "12313",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 1048,
+    "receive_customer_num": 1170,
     "total_coupon_num": 4000
   },
   "13374": {
@@ -2396,7 +2146,7 @@
     "brand_id": "13374",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 586,
+    "receive_customer_num": 630,
     "total_coupon_num": 4000
   },
   "11478": {
@@ -2406,7 +2156,7 @@
     "brand_id": "11478",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 272,
+    "receive_customer_num": 294,
     "total_coupon_num": 4000
   },
   "14041": {
@@ -2416,7 +2166,7 @@
     "brand_id": "14041",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 535,
+    "receive_customer_num": 571,
     "total_coupon_num": 4000
   },
   "11948": {
@@ -2426,7 +2176,7 @@
     "brand_id": "11948",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 532,
+    "receive_customer_num": 564,
     "total_coupon_num": 4000
   },
   "11743": {
@@ -2436,7 +2186,7 @@
     "brand_id": "11743",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 630,
+    "receive_customer_num": 672,
     "total_coupon_num": 4000
   },
   "12139": {
@@ -2446,7 +2196,7 @@
     "brand_id": "12139",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 539,
+    "receive_customer_num": 575,
     "total_coupon_num": 4000
   },
   "15464": {
@@ -2456,7 +2206,7 @@
     "brand_id": "15464",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 651,
+    "receive_customer_num": 701,
     "total_coupon_num": 4000
   },
   "15920": {
@@ -2466,7 +2216,7 @@
     "brand_id": "15920",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 614,
+    "receive_customer_num": 663,
     "total_coupon_num": 4000
   },
   "15340": {
@@ -2476,7 +2226,7 @@
     "brand_id": "15340",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 733,
+    "receive_customer_num": 796,
     "total_coupon_num": 4000
   },
   "12131": {
@@ -2486,7 +2236,7 @@
     "brand_id": "12131",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 783,
+    "receive_customer_num": 859,
     "total_coupon_num": 4000
   },
   "11880": {
@@ -2496,7 +2246,7 @@
     "brand_id": "11880",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 549,
+    "receive_customer_num": 580,
     "total_coupon_num": 4000
   },
   "15356": {
@@ -2506,7 +2256,7 @@
     "brand_id": "15356",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 548,
+    "receive_customer_num": 584,
     "total_coupon_num": 4000
   },
   "17208": {
@@ -2516,7 +2266,7 @@
     "brand_id": "17208",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 581,
+    "receive_customer_num": 620,
     "total_coupon_num": 4000
   },
   "12580": {
@@ -2526,7 +2276,7 @@
     "brand_id": "12580",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 302,
+    "receive_customer_num": 356,
     "total_coupon_num": 2000
   },
   "15768": {
@@ -2536,7 +2286,7 @@
     "brand_id": "15768",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 495,
+    "receive_customer_num": 527,
     "total_coupon_num": 4000
   },
   "17425": {
@@ -2546,7 +2296,7 @@
     "brand_id": "17425",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 586,
+    "receive_customer_num": 625,
     "total_coupon_num": 4000
   },
   "1138": {
@@ -2556,7 +2306,7 @@
     "brand_id": "1138",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 240,
+    "receive_customer_num": 258,
     "total_coupon_num": 4000
   },
   "15945": {
@@ -2566,7 +2316,7 @@
     "brand_id": "15945",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 670,
+    "receive_customer_num": 717,
     "total_coupon_num": 4000
   },
   "12572": {
@@ -2576,7 +2326,7 @@
     "brand_id": "12572",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 535,
+    "receive_customer_num": 572,
     "total_coupon_num": 4000
   },
   "1218": {
@@ -2586,7 +2336,7 @@
     "brand_id": "1218",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 561,
+    "receive_customer_num": 594,
     "total_coupon_num": 4000
   },
   "1056": {
@@ -2596,7 +2346,7 @@
     "brand_id": "1056",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 560,
+    "receive_customer_num": 596,
     "total_coupon_num": 4000
   },
   "11597": {
@@ -2606,7 +2356,7 @@
     "brand_id": "11597",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 615,
+    "receive_customer_num": 657,
     "total_coupon_num": 4000
   },
   "1195": {
@@ -2616,7 +2366,7 @@
     "brand_id": "1195",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 283,
+    "receive_customer_num": 310,
     "total_coupon_num": 4000
   },
   "12612": {
@@ -2626,7 +2376,7 @@
     "brand_id": "12612",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 554,
+    "receive_customer_num": 590,
     "total_coupon_num": 4000
   },
   "11353": {
@@ -2636,7 +2386,7 @@
     "brand_id": "11353",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 644,
+    "receive_customer_num": 693,
     "total_coupon_num": 4000
   },
   "13178": {
@@ -2646,7 +2396,7 @@
     "brand_id": "13178",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 532,
+    "receive_customer_num": 571,
     "total_coupon_num": 4000
   },
   "12241": {
@@ -2656,7 +2406,7 @@
     "brand_id": "12241",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 911,
+    "receive_customer_num": 1010,
     "total_coupon_num": 4000
   },
   "11939": {
@@ -2666,7 +2416,7 @@
     "brand_id": "11939",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 338,
+    "receive_customer_num": 368,
     "total_coupon_num": 4000
   },
   "12297": {
@@ -2676,7 +2426,7 @@
     "brand_id": "12297",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 611,
+    "receive_customer_num": 651,
     "total_coupon_num": 4000
   },
   "12376": {
@@ -2686,7 +2436,7 @@
     "brand_id": "12376",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 631,
+    "receive_customer_num": 673,
     "total_coupon_num": 4000
   },
   "12006": {
@@ -2696,7 +2446,7 @@
     "brand_id": "12006",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 509,
+    "receive_customer_num": 540,
     "total_coupon_num": 4000
   },
   "12469": {
@@ -2706,7 +2456,7 @@
     "brand_id": "12469",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 834,
+    "receive_customer_num": 911,
     "total_coupon_num": 4000
   },
   "15267": {
@@ -2716,7 +2466,7 @@
     "brand_id": "15267",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 681,
+    "receive_customer_num": 744,
     "total_coupon_num": 4000
   },
   "11687": {
@@ -2726,7 +2476,7 @@
     "brand_id": "11687",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 827,
+    "receive_customer_num": 905,
     "total_coupon_num": 4000
   },
   "12510": {
@@ -2736,7 +2486,7 @@
     "brand_id": "12510",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 250,
+    "receive_customer_num": 273,
     "total_coupon_num": 4000
   },
   "11837": {
@@ -2746,7 +2496,7 @@
     "brand_id": "11837",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 337,
+    "receive_customer_num": 360,
     "total_coupon_num": 4000
   },
   "966": {
@@ -2756,7 +2506,7 @@
     "brand_id": "966",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 276,
+    "receive_customer_num": 297,
     "total_coupon_num": 4000
   },
   "27311": {
@@ -2766,7 +2516,7 @@
     "brand_id": "27311",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 548,
+    "receive_customer_num": 577,
     "total_coupon_num": 4000
   },
   "13447": {
@@ -2776,7 +2526,7 @@
     "brand_id": "13447",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 572,
+    "receive_customer_num": 604,
     "total_coupon_num": 4000
   },
   "24412": {
@@ -2786,7 +2536,7 @@
     "brand_id": "24412",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 568,
+    "receive_customer_num": 600,
     "total_coupon_num": 4000
   },
   "16239": {
@@ -2796,7 +2546,7 @@
     "brand_id": "16239",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 749,
+    "receive_customer_num": 802,
     "total_coupon_num": 2000
   },
   "15372": {
@@ -2806,7 +2556,7 @@
     "brand_id": "15372",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 538,
+    "receive_customer_num": 569,
     "total_coupon_num": 3000
   },
   "24904": {
@@ -2816,7 +2566,7 @@
     "brand_id": "24904",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 522,
+    "receive_customer_num": 552,
     "total_coupon_num": 4000
   },
   "18591": {
@@ -2826,7 +2576,7 @@
     "brand_id": "18591",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 526,
+    "receive_customer_num": 555,
     "total_coupon_num": 4000
   },
   "13157": {
@@ -2836,7 +2586,7 @@
     "brand_id": "13157",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 402,
+    "receive_customer_num": 430,
     "total_coupon_num": 4000
   },
   "25414": {
@@ -2846,7 +2596,7 @@
     "brand_id": "25414",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 574,
+    "receive_customer_num": 610,
     "total_coupon_num": 4000
   },
   "12515": {
@@ -2856,7 +2606,7 @@
     "brand_id": "12515",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 550,
+    "receive_customer_num": 580,
     "total_coupon_num": 4000
   },
   "16923": {
@@ -2866,7 +2616,7 @@
     "brand_id": "16923",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 523,
+    "receive_customer_num": 553,
     "total_coupon_num": 4000
   },
   "13390": {
@@ -2876,7 +2626,7 @@
     "brand_id": "13390",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 239,
+    "receive_customer_num": 267,
     "total_coupon_num": 4000
   },
   "11537": {
@@ -2886,7 +2636,7 @@
     "brand_id": "11537",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 282,
+    "receive_customer_num": 304,
     "total_coupon_num": 4000
   },
   "11601": {
@@ -2896,7 +2646,7 @@
     "brand_id": "11601",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 536,
+    "receive_customer_num": 564,
     "total_coupon_num": 4000
   },
   "18554": {
@@ -2906,7 +2656,7 @@
     "brand_id": "18554",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 542,
+    "receive_customer_num": 573,
     "total_coupon_num": 4000
   },
   "18660": {
@@ -2916,7 +2666,7 @@
     "brand_id": "18660",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 510,
+    "receive_customer_num": 539,
     "total_coupon_num": 4000
   },
   "12351": {
@@ -2926,7 +2676,7 @@
     "brand_id": "12351",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 533,
+    "receive_customer_num": 564,
     "total_coupon_num": 4000
   },
   "11973": {
@@ -2936,7 +2686,7 @@
     "brand_id": "11973",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 642,
+    "receive_customer_num": 689,
     "total_coupon_num": 4000
   },
   "11995": {
@@ -2946,7 +2696,7 @@
     "brand_id": "11995",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 310,
+    "receive_customer_num": 340,
     "total_coupon_num": 4000
   },
   "15257": {
@@ -2956,7 +2706,7 @@
     "brand_id": "15257",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 517,
+    "receive_customer_num": 545,
     "total_coupon_num": 4000
   },
   "15818": {
@@ -2966,7 +2716,7 @@
     "brand_id": "15818",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 533,
+    "receive_customer_num": 564,
     "total_coupon_num": 4000
   },
   "12133": {
@@ -2976,7 +2726,257 @@
     "brand_id": "12133",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
+    "receive_customer_num": 630,
+    "total_coupon_num": 4000
+  },
+  "11694": {
+    "coupon_id": 67327,
+    "coupon_name": "15元上海矽朋品牌商品券",
+    "brand_name": "Siproin(上海矽朋)",
+    "brand_id": "11694",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 719,
+    "total_coupon_num": 4000
+  },
+  "13181": {
+    "coupon_id": 67328,
+    "coupon_name": "<品牌新人>15元索斯特品牌商品券",
+    "brand_name": "SOSET(索斯特)",
+    "brand_id": "13181",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 405,
+    "total_coupon_num": 4000
+  },
+  "12586": {
+    "coupon_id": 67329,
+    "coupon_name": "15元斯瑞特品牌商品券",
+    "brand_name": "SRT(斯瑞特)",
+    "brand_id": "12586",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 580,
+    "total_coupon_num": 4000
+  },
+  "12547": {
+    "coupon_id": 67330,
+    "coupon_name": "15元德律风根品牌商品券",
+    "brand_name": "TFSS(德律风根)",
+    "brand_id": "12547",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 561,
+    "total_coupon_num": 4000
+  },
+  "11696": {
+    "coupon_id": 67331,
+    "coupon_name": "15元泰晶品牌商品券",
+    "brand_name": "TKD(泰晶)",
+    "brand_id": "11696",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 608,
+    "total_coupon_num": 4000
+  },
+  "11401": {
+    "coupon_id": 67354,
+    "coupon_name": "15元黄宝石品牌商品券",
+    "brand_name": "TOPAZCON(黄宝石)",
+    "brand_id": "11401",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 751,
+    "total_coupon_num": 3000
+  },
+  "11941": {
+    "coupon_id": 67355,
+    "coupon_name": "15元天源品牌商品券",
+    "brand_name": "TPOWER(天源)",
+    "brand_id": "11941",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
     "receive_customer_num": 599,
+    "total_coupon_num": 4000
+  },
+  "12546": {
+    "coupon_id": 67356,
+    "coupon_name": "15元创捷品牌商品券",
+    "brand_name": "TROQ(创捷)",
+    "brand_id": "12546",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 610,
+    "total_coupon_num": 4000
+  },
+  "18304": {
+    "coupon_id": 67357,
+    "coupon_name": "<品牌新人>15元万盛品牌商品券",
+    "brand_name": "WALSON(万盛)",
+    "brand_id": "18304",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 384,
+    "total_coupon_num": 1000
+  },
+  "1250": {
+    "coupon_id": 67359,
+    "coupon_name": "15元worldsemi品牌商品券",
+    "brand_name": "worldsemi",
+    "brand_id": "1250",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 708,
+    "total_coupon_num": 4000
+  },
+  "18771": {
+    "coupon_id": 67360,
+    "coupon_name": "<品牌新人>15元兴华鑫品牌商品券",
+    "brand_name": "XHXDZ(兴华鑫)",
+    "brand_id": "18771",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 283,
+    "total_coupon_num": 4000
+  },
+  "12211": {
+    "coupon_id": 67361,
+    "coupon_name": "15元信路达品牌商品券",
+    "brand_name": "XINLUDA(信路达)",
+    "brand_id": "12211",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 624,
+    "total_coupon_num": 4000
+  },
+  "16031": {
+    "coupon_id": 67362,
+    "coupon_name": "15元旭茂微品牌商品券",
+    "brand_name": "XUMAO(旭茂微)",
+    "brand_id": "16031",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 608,
+    "total_coupon_num": 4000
+  },
+  "15465": {
+    "coupon_id": 67363,
+    "coupon_name": "15元宇熙精密品牌商品券",
+    "brand_name": "Yxcon(宇熙精密)",
+    "brand_id": "15465",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 591,
+    "total_coupon_num": 4000
+  },
+  "16617": {
+    "coupon_id": 67364,
+    "coupon_name": "15元温达电子品牌商品券",
+    "brand_name": "ZGWD(温达电子)",
+    "brand_id": "16617",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 574,
+    "total_coupon_num": 4000
+  },
+  "16268": {
+    "coupon_id": 67367,
+    "coupon_name": "<品牌新人>15元同晶品牌指定类目商品券",
+    "brand_name": "同晶",
+    "brand_id": "16268",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 357,
+    "total_coupon_num": 4000
+  },
+  "13155": {
+    "coupon_id": 67379,
+    "coupon_name": "<品牌新人>15元千如品牌商品券",
+    "brand_name": "ABC(千如)",
+    "brand_id": "13155",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 368,
+    "total_coupon_num": 4000
+  },
+  "11549": {
+    "coupon_id": 67382,
+    "coupon_name": "15元安邦品牌商品券",
+    "brand_name": "AnBon(安邦)",
+    "brand_id": "11549",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 592,
+    "total_coupon_num": 3000
+  },
+  "15280": {
+    "coupon_id": 67397,
+    "coupon_name": "15元爱普微品牌商品券",
+    "brand_name": "APV(爱普微)",
+    "brand_id": "15280",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 772,
+    "total_coupon_num": 4000
+  },
+  "12175": {
+    "coupon_id": 67423,
+    "coupon_name": "15元蝙蝠无线品牌商品券",
+    "brand_name": "BAT WIRELESS(蝙蝠无线)",
+    "brand_id": "12175",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 693,
+    "total_coupon_num": 4000
+  },
+  "11393": {
+    "coupon_id": 67428,
+    "coupon_name": "<品牌新人>15元伯恩半导体品牌商品券",
+    "brand_name": "BORN(伯恩半导体)",
+    "brand_id": "11393",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 299,
+    "total_coupon_num": 4000
+  },
+  "16108": {
+    "coupon_id": 67431,
+    "coupon_name": "15元宝讯品牌商品券",
+    "brand_name": "BXCONN(宝讯)",
+    "brand_id": "16108",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 672,
+    "total_coupon_num": 4000
+  },
+  "27055": {
+    "coupon_id": 67432,
+    "coupon_name": "15元今凯品牌商品券",
+    "brand_name": "CHK(今凯)",
+    "brand_id": "27055",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 549,
+    "total_coupon_num": 4000
+  },
+  "1262": {
+    "coupon_id": 67434,
+    "coupon_name": "<品牌新人>15元灿科盟品牌商品券",
+    "brand_name": "Ckmtw(灿科盟)",
+    "brand_id": "1262",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 292,
+    "total_coupon_num": 4000
+  },
+  "15742": {
+    "coupon_id": 67436,
+    "coupon_name": "15元中戈泰斗品牌商品券",
+    "brand_name": "cntitle(中戈泰斗)",
+    "brand_id": "15742",
+    "min_order_amount": 16.0,
+    "coupon_amount": 15.0,
+    "receive_customer_num": 554,
     "total_coupon_num": 4000
   },
   "17310": {
@@ -2986,7 +2986,7 @@
     "brand_id": "17310",
     "min_order_amount": 21.0,
     "coupon_amount": 20.0,
-    "receive_customer_num": 339,
+    "receive_customer_num": 353,
     "total_coupon_num": 1000
   },
   "12388": {
@@ -2996,7 +2996,7 @@
     "brand_id": "12388",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 230,
+    "receive_customer_num": 250,
     "total_coupon_num": 1000
   },
   "11962": {
@@ -3006,7 +3006,7 @@
     "brand_id": "11962",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 261,
+    "receive_customer_num": 278,
     "total_coupon_num": 1000
   },
   "12474": {
@@ -3016,7 +3016,7 @@
     "brand_id": "12474",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 183,
+    "receive_customer_num": 212,
     "total_coupon_num": 500
   },
   "15458": {
@@ -3026,7 +3026,7 @@
     "brand_id": "15458",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 185,
+    "receive_customer_num": 206,
     "total_coupon_num": 500
   },
   "27404": {
@@ -3036,7 +3036,7 @@
     "brand_id": "27404",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 322,
+    "receive_customer_num": 345,
     "total_coupon_num": 2000
   },
   "27382": {
@@ -3046,7 +3046,7 @@
     "brand_id": "27382",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 301,
+    "receive_customer_num": 322,
     "total_coupon_num": 2000
   },
   "15964": {
@@ -3056,7 +3056,7 @@
     "brand_id": "15964",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 365,
+    "receive_customer_num": 384,
     "total_coupon_num": 2000
   },
   "18649": {
@@ -3066,7 +3066,7 @@
     "brand_id": "18649",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 417,
+    "receive_customer_num": 439,
     "total_coupon_num": 2000
   },
   "18367": {
@@ -3076,7 +3076,7 @@
     "brand_id": "18367",
     "min_order_amount": 16.0,
     "coupon_amount": 15.0,
-    "receive_customer_num": 342,
+    "receive_customer_num": 360,
     "total_coupon_num": 2000
   },
   "15210": {
@@ -3086,7 +3086,7 @@
     "brand_id": "15210",
     "min_order_amount": 11.0,
     "coupon_amount": 10.0,
-    "receive_customer_num": 237,
+    "receive_customer_num": 251,
     "total_coupon_num": 1000
   },
   "11721": {
@@ -3096,7 +3096,7 @@
     "brand_id": "11721",
     "min_order_amount": 10.0,
     "coupon_amount": 9.0,
-    "receive_customer_num": 169,
+    "receive_customer_num": 185,
     "total_coupon_num": 1000
   },
   "27314": {
@@ -3106,7 +3106,7 @@
     "brand_id": "27314",
     "min_order_amount": 10.0,
     "coupon_amount": 9.0,
-    "receive_customer_num": 243,
+    "receive_customer_num": 263,
     "total_coupon_num": 1000
   },
   "18656": {
@@ -3116,7 +3116,7 @@
     "brand_id": "18656",
     "min_order_amount": 10.0,
     "coupon_amount": 9.0,
-    "receive_customer_num": 265,
+    "receive_customer_num": 280,
     "total_coupon_num": 2000
   },
   "17495": {
@@ -3126,7 +3126,7 @@
     "brand_id": "17495",
     "min_order_amount": 10.0,
     "coupon_amount": 9.0,
-    "receive_customer_num": 269,
+    "receive_customer_num": 285,
     "total_coupon_num": 2000
   }
 }
