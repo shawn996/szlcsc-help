@@ -120,13 +120,37 @@ class CouponApp {
   fmt(n) { return Number.isInteger(n) ? String(n) : Number(n).toFixed(1); }
   esc(s) { return String(s).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m])); }
 
+  // K6 目录卡模板（浏览模式与搜索模式的分类命中区共用）
+  catCardHtml(c) {
+    return `<button class="cat-card" data-name="${this.esc(c.name)}" type="button">
+      <div class="cat-top">
+        <span class="cat-name">${this.esc(c.name)}</span>
+        <span class="cat-count">${c.count} 张</span>
+      </div>
+      <div class="cat-brands" title="品牌：${this.esc(this.brandList(c).join('、'))}"><b>${this.esc(this.brandPreview(c))}</b></div>
+      <div class="cat-deal"><span class="lbl">最高优惠</span><b>满${this.fmt(c.best.min_order_amount)}减${this.fmt(c.best.coupon_amount)}</b></div>
+    </button>`;
+  }
+
+  bindCatCards(scope) {
+    scope.querySelectorAll('.cat-card').forEach(el =>
+      el.addEventListener('click', () => this.openCat(el.dataset.name)));
+  }
+
   renderGrid() {
     const grid = document.getElementById('grid');
     const countEl = document.getElementById('count');
 
-    // 搜索模式：按品牌分组，只显示匹配到的券
+    // 搜索模式：分类名命中的分类卡片优先展示，其后为匹配券条
     if (this.query) {
       grid.classList.add('flat');
+
+      // 分类名命中搜索词的分类（排序跟随主排序键）
+      const q = this.query.toLowerCase();
+      const hitCats = this.cats
+        .filter(c => c.name.toLowerCase().includes(q))
+        .sort((a, b) => this.sortCats(a, b));
+
       const list = this.matchedCoupons();
 
       // 组内排序键
@@ -154,11 +178,24 @@ class CouponApp {
       const ordered = [];
       for (const g of garr) for (const it of g.items) ordered.push(it);
 
-      // 每行与弹窗内券条完全一致：品牌名 + 券名 + 所属分类（空白区） + 满减 + 去领券
-      grid.innerHTML = ordered.length
-        ? ordered.map(it => this.couponCard(it.x, null, false, it.cats)).join('')
-        : '<div class="empty"><div class="em">🔍</div><p>没有匹配的优惠券，换个关键词试试</p></div>';
-      countEl.innerHTML = `匹配 <b>${ordered.length}</b> 张券 · ${garr.length} 个品牌`;
+      // 分类命中区（优先） + 券条列表
+      let html = '';
+      if (hitCats.length) {
+        html += `<div class="hit-cats"><div class="hit-title">匹配的分类 · <b>${hitCats.length}</b> 个（点击查看分类内全部品牌券）</div>`
+          + `<div class="hit-grid">${hitCats.map(c => this.catCardHtml(c)).join('')}</div></div>`;
+      }
+      if (ordered.length) {
+        html += ordered.map(it => this.couponCard(it.x, null, false, it.cats)).join('');
+      }
+      if (!hitCats.length && !ordered.length) {
+        html = '<div class="empty"><div class="em">🔍</div><p>没有匹配的分类或优惠券，换个关键词试试</p></div>';
+      }
+      grid.innerHTML = html;
+      this.bindCatCards(grid);
+      const parts = [];
+      if (hitCats.length) parts.push(`<b>${hitCats.length}</b> 个分类`);
+      if (ordered.length) parts.push(`<b>${ordered.length}</b> 张券 · ${garr.length} 个品牌`);
+      countEl.innerHTML = '匹配 ' + parts.join(' · ');
       return;
     }
 
@@ -168,17 +205,8 @@ class CouponApp {
     if (!list.length) {
       grid.innerHTML = '<div class="empty"><div class="em">🔍</div><p>没有匹配的分类，换个关键词试试</p></div>';
     } else {
-      grid.innerHTML = list.map(c => `
-        <button class="cat-card" data-name="${this.esc(c.name)}" type="button">
-          <div class="cat-top">
-            <span class="cat-name">${this.esc(c.name)}</span>
-            <span class="cat-count">${c.count} 张</span>
-          </div>
-          <div class="cat-brands" title="品牌：${this.esc(this.brandList(c).join('、'))}"><b>${this.esc(this.brandPreview(c))}</b></div>
-          <div class="cat-deal"><span class="lbl">最高优惠</span><b>满${this.fmt(c.best.min_order_amount)}减${this.fmt(c.best.coupon_amount)}</b></div>
-        </button>`).join('');
-      grid.querySelectorAll('.cat-card').forEach(el =>
-        el.addEventListener('click', () => this.openCat(el.dataset.name)));
+      grid.innerHTML = list.map(c => this.catCardHtml(c)).join('');
+      this.bindCatCards(grid);
     }
     countEl.innerHTML = `共 <b>${this.cats.length}</b> 个分类 · <b>${this.total}</b> 张券`;
   }

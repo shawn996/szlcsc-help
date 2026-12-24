@@ -142,6 +142,11 @@ button{font-family:inherit}
 .grid:not(.flat){max-width:var(--maxw);margin:0 auto}
 /* 搜索模式：单列券横条列表（限宽居中，与头部对齐） */
 .grid.flat{display:flex;flex-direction:column;gap:10px;max-width:var(--maxw);margin:0 auto}
+/* 搜索结果：分类名命中的分类卡片区块（优先于券条展示） */
+.hit-cats{display:flex;flex-direction:column;gap:10px;margin-bottom:6px}
+.hit-title{font-size:13.5px;color:var(--muted)}
+.hit-title b{color:var(--text);font-weight:700;font-variant-numeric:tabular-nums}
+.hit-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
 @media(min-width:1192px){.grid:not(.flat){grid-template-columns:repeat(4,minmax(270px,1fr))}}
 @media(min-width:1484px){.grid:not(.flat){grid-template-columns:repeat(5,minmax(270px,1fr))}}
 
